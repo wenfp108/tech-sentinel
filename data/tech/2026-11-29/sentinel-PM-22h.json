@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-11-29T22:54:37.412Z",
+    "session": "PM",
+    "trend_summary": {
+      "VIRAL_GIANT": 3,
+      "CORE_PRAGMATISM": 13,
+      "VIRAL_UNCATEGORIZED": 28,
+      "TECH_ACCELERATOR": 7,
+      "KNOWLEDGE_BASE": 3,
+      "TALENT_GROWTH": 1
+    }
+  },
+  "items": [
+    {
+      "name": "nullmoth/daisy",
+      "stars": 349,
+      "full_text": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/nullmoth/daisy"
+    },
+    {
+      "name": "forguse/ref-to-pptx-skill",
+      "stars": 316,
+      "full_text": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/forguse/ref-to-pptx-skill"
+    },
+    {
+      "name": "saintaddyy/discord-tunnel",
+      "stars": 205,
+      "full_text": "Tunnel: Discord без блокировок — переключатель обхода (zapret) прямо в окне звонка. Windows 10/11.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/saintaddyy/discord-tunnel"
+    },
+    {
+      "name": "Clasponpierce/pokerwise-ai-trainer",
+      "stars": 176,
+      "full_text": "AI poker coach that reads your hand histories: why you lose from the small blind, leak reports in bb/100, and drills built from your own hands.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Clasponpierce/pokerwise-ai-trainer"
+    },
+    {
+      "name": "MopMonkAI/MopMonk-DS-1.0-Preview",
+      "stars": 145,
+      "full_text": "MopMonk-DS-1.0-Preview: Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview"
+    },
+    {
+      "name": "CrushCraneModify/poker-tiltguard",
+      "stars": 142,
+      "full_text": "Poker bankroll tracker and session timer: a session ring, tilt signals, stop-loss limits and a bankroll chart per limit. Free and open source.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/CrushCraneModify/poker-tiltguard"
+    },
+    {
+      "name": "emilnator/orbit",
+      "stars": 93,
+      "full_text": "Orbit Browser: the fast, quiet browser for the Mac. Rust and gpui over Chromium.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/emilnator/orbit"
+    },
+    {
+      "name": "edwardwc/ferrule-os",
+      "stars": 72,
+      "full_text": "Minimal capability-oriented x86-64 Rust microkernel with Ring 3 zero-copy DAG networking, lock-free conntrack, POSIX sandbox, and Intel VT-d IOMMU isolation",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/edwardwc/ferrule-os"
+    },
+    {
+      "name": "SashaMIT/24-7-ai-orchestrator",
+      "stars": 67,
+      "full_text": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SashaMIT/24-7-ai-orchestrator"
+    },
+    {
+      "name": "shashanks44/play-ht-pro-2026",
+      "stars": 67,
+      "full_text": "Play Ht Pro 2026 for Windows 10/11. Generates realistic text to speech from scripts, fine tunes voice pitch and emotion, and exports audio files for videos, podcasts and narration projects.",
+      "tags": [
+        "CORE_PRAGMATISM",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/shashanks44/play-ht-pro-2026"
+    },
+    {
+      "name": "Oathbreaker-AI/oathburn",
+      "stars": 67,
+      "full_text": "Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Oathbreaker-AI/oathburn"
+    },
+    {
+      "name": "SouthStarWarm02/aomei-partition-assistant-pro-10",
+      "stars": 66,
+      "full_text": "Aomei Partition Assistant Pro 10 for Windows 10/11. Resizes, merges, splits and clones disk partitions, migrates the OS to a new SSD and converts MBR to GPT to reorganize drives without reinstalling.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SouthStarWarm02/aomei-partition-assistant-pro-10"
+    },
+    {
+      "name": "sulli8873/kitty-terminal-pro",
+      "stars": 64,
+      "full_text": "Kitty Terminal Pro for Windows 10/11. Runs GPU-accelerated terminal sessions with split panes, tabs, and session layouts, letting you manage multiple shells and remote SSH connections in one fast window.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/sulli8873/kitty-terminal-pro"
+    },
+    {
+      "name": "true-dev-fox07/stickypassword-premium",
+      "stars": 64,
+      "full_text": "Stickypassword Premium for Windows 10/11. Stores passwords and login credentials in an encrypted local vault, fills them into websites and apps automatically, and syncs the vault across devices with two-factor authentication.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/true-dev-fox07/stickypassword-premium"
+    },
+    {
+      "name": "sidorov67/haiper-ai-pro",
+      "stars": 64,
+      "full_text": "Haiper AI Pro for Windows 10/11. Generates short AI video clips from text prompts and still images, letting creators storyboard scenes, animate concepts and export clips for social posts or client previews.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/sidorov67/haiper-ai-pro"
+    },
+    {
+      "name": "rafael-parker3/stable-video-diffusion-pro",
+      "stars": 63,
+      "full_text": "Stable Video Diffusion Pro for Windows 10/11. Generates short video clips from still images, letting you animate photos and concept art with adjustable motion and frame settings.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/rafael-parker3/stable-video-diffusion-pro"
+    },
+    {
+      "name": "RizkiM4rtins66/mcdsp-fb-6500-v7",
+      "stars": 63,
+      "full_text": "Mcdsp Fb 6500 V7 for Windows 10/11. Mixes and masters audio with a filter bank plugin, letting you shape frequencies across multiple bands for precise tonal control in music production.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/RizkiM4rtins66/mcdsp-fb-6500-v7"
+    },
+    {
+      "name": "zbennett11/siemens-nx-2406",
+      "stars": 63,
+      "full_text": "Siemens Nx 2406 for Windows 10/11. Builds 3D CAD models, assembles parts and generates manufacturing toolpaths, letting engineers design, simulate and prepare components for production in one integrated workflow.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zbennett11/siemens-nx-2406"
+    },
+    {
+      "name": "surya-long/bentley-microstation-connect",
+      "stars": 63,
+      "full_text": "Bentley Microstation Connect for Windows 10/11. Drafts and edits precise 2D and 3D engineering designs, combining CAD drawings with reality meshes and point clouds to deliver infrastructure models for roads, bridges and plants.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/surya-long/bentley-microstation-connect"
+    },
+    {
+      "name": "s0ftcli67/canon-dpp-express-pro",
+      "stars": 62,
+      "full_text": "Canon Dpp Express Pro for Windows 10/11. Edits and develops RAW photos from Canon cameras, adjusting exposure, white balance and color, then exports finished JPEG or TIFF files for sharing and printing.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/s0ftcli67/canon-dpp-express-pro"
+    },
+    {
+      "name": "south-works21/leica-fotos-desktop-2026",
+      "stars": 62,
+      "full_text": "Leica Fotos Desktop 2026 for Windows 10/11. Transfers photos and videos from your Leica camera over Wi-Fi or USB, then browses, edits and exports the shots directly on your desktop.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/south-works21/leica-fotos-desktop-2026"
+    }
+  ]
+}
