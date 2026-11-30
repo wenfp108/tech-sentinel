@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-01T02:05:50.018Z",
+    "session": "AM",
+    "trend_summary": {
+      "VIRAL_GIANT": 43,
+      "TECH_ACCELERATOR": 4,
+      "CORE_PRAGMATISM": 4
+    }
+  },
+  "items": [
+    {
+      "name": "oatraven/pro-tools-audio-x64",
+      "stars": 783,
+      "full_text": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/oatraven/pro-tools-audio-x64"
+    },
+    {
+      "name": "AttilaHuff/roblox-executor-x64",
+      "stars": 766,
+      "full_text": "Roblox Executor, Roblox, Roblox Executor Roblox Executor, Roblox Executor",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/AttilaHuff/roblox-executor-x64"
+    },
+    {
+      "name": "syscall879/nsp-box-emulator-x64",
+      "stars": 756,
+      "full_text": "Nsp Box Emulator, Nsp Box Emulator Windows, Nsp Box Emulator, NSP Box",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/syscall879/nsp-box-emulator-x64"
+    },
+    {
+      "name": "chunkbuffer/gemma-3-local-ai-win64",
+      "stars": 736,
+      "full_text": "Gemma 3 Local Ai, Gemma 3, Gemma 3 Local Ai Download, Gemma 3 Local Ai",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64"
+    },
+    {
+      "name": "egretprairie62787/solana-bot-cli",
+      "stars": 700,
+      "full_text": "Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/egretprairie62787/solana-bot-cli"
+    },
+    {
+      "name": "douglas3554/uniswap-v4-mev-bot",
+      "stars": 689,
+      "full_text": "Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/douglas3554/uniswap-v4-mev-bot"
+    },
+    {
+      "name": "sparktart87/localsend-pro",
+      "stars": 674,
+      "full_text": "Localsend, Localsend Windows, Localsend, LocalSend",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/sparktart87/localsend-pro"
+    },
+    {
+      "name": "tantivyassembly/american-truck-simulator-companion-x64",
+      "stars": 670,
+      "full_text": "American Truck Simulator, American Truck Simulator Download, American Truck Simulator",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64"
+    },
+    {
+      "name": "statorwander4815/reaper-daw",
+      "stars": 659,
+      "full_text": "Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/statorwander4815/reaper-daw"
+    },
+    {
+      "name": "gatehouse10/elite-dangerous-overlay-x64",
+      "stars": 632,
+      "full_text": "Elite Dangerous Overlay, Elite Dangerous, Elite Dangerous Overlay Download, Elite Dangerous Overlay",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/gatehouse10/elite-dangerous-overlay-x64"
+    },
+    {
+      "name": "mays69426/oobabooga-webui",
+      "stars": 613,
+      "full_text": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/mays69426/oobabooga-webui"
+    },
+    {
+      "name": "Graysons504/liveportrait-webui",
+      "stars": 607,
+      "full_text": "Liveportrait Webui, LivePortrait, Liveportrait Webui Download, Liveportrait Webui",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Graysons504/liveportrait-webui"
+    },
+    {
+      "name": "rickhayashi296/codex-executor-luau",
+      "stars": 607,
+      "full_text": "Codex Executor Luau, Codex Executor, Codex Executor Luau Roblox Executor, Codex Executor Luau",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/rickhayashi296/codex-executor-luau"
+    },
+    {
+      "name": "uplandmiller/claude-code-cli-studio-x64",
+      "stars": 593,
+      "full_text": "Claude Code Cli, Claude Code Cli Download, Claude Code Cli",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/uplandmiller/claude-code-cli-studio-x64"
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "stars": 582,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "name": "Mata60/jupiter-trading-bot",
+      "stars": 555,
+      "full_text": "Jupiter Trading Bot, Jupiter Trading Bot Windows, Jupiter Trading Bot, Jupiter",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Mata60/jupiter-trading-bot"
+    },
+    {
+      "name": "owl663/minecraft-overlay-x64",
+      "stars": 541,
+      "full_text": "Minecraft Overlay, Minecraft, Minecraft Overlay Download, Minecraft Overlay",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/owl663/minecraft-overlay-x64"
+    },
+    {
+      "name": "BjornLester82/code-blocks-session-manager-x64",
+      "stars": 521,
+      "full_text": "Code::Blocks Code Blocks Session Manager, Code Blocks Session Manager, Code::Blocks, Code Blocks Session Manager",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/BjornLester82/code-blocks-session-manager-x64"
+    },
+    {
+      "name": "catherinehosseini/trellis-3d-cuda",
+      "stars": 503,
+      "full_text": "Trellis 3D Cuda, Trellis 3D Cuda Windows, Trellis 3D Cuda, TRELLIS 3D",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/catherinehosseini/trellis-3d-cuda"
+    },
+    {
+      "name": "kendrick4327/do-not-stop-script-x64",
+      "stars": 472,
+      "full_text": "Do Not Stop Script, Do Not Stop., Do Not Stop Script Script GUI, Do Not Stop Script",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/kendrick4327/do-not-stop-script-x64"
+    },
+    {
+      "name": "elkar84/openxcom-windows-strategy-game",
+      "stars": 470,
+      "full_text": "Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/elkar84/openxcom-windows-strategy-game"
+    },
+    {
+      "name": "semaphorenamespace/gnu-image-manipulation-program-portable-x64",
+      "stars": 466,
+      "full_text": "Gnu Image Manipulation Program Portable, Gnu Image Manipulation Program Portable Windows, Gnu Image Manipulation Program Portable, GNU Image Manipulation P",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/semaphorenamespace/gnu-image-manipulation-program-portable-x64"
+    },
+    {
+      "name": "fuseairflow57/codex-executor",
+      "stars": 464,
+      "full_text": "Codex Executor, Codex Executor Windows, Codex Executor, Codex",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/fuseairflow57/codex-executor"
+    },
+    {
+      "name": "mocasus/unprompted",
+      "stars": 463,
+      "full_text": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/mocasus/unprompted"
+    },
+    {
+      "name": "phillip3275/parallels-desktop-setup",
+      "stars": 456,
+      "full_text": "Parallels Desktop Setup, Parallels Desktop, Parallels Desktop Setup Download, Parallels Desktop Setup",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/phillip3275/parallels-desktop-setup"
+    },
+    {
+      "name": "Kite725/doom-engine-windows",
+      "stars": 454,
+      "full_text": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Kite725/doom-engine-windows"
+    },
+    {
+      "name": "sienna247/binance-trading-bot-sniper",
+      "stars": 453,
+      "full_text": "Binance Trading Bot Sniper, Binance Trading Bot Sniper Windows, Binance Trading Bot Sniper, Binance Trading Bot",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/sienna247/binance-trading-bot-sniper"
+    },
+    {
+      "name": "Willow-01409/windows-handheld-gaming-companion",
+      "stars": 450,
+      "full_text": "Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Willow-01409/windows-handheld-gaming-companion"
+    },
+    {
+      "name": "xeno131747/unreal-engine-archive-explorer",
+      "stars": 446,
+      "full_text": "Free Windows Unreal Engine 4 & 5 archive viewer to browse PAK files, inspect game assets, preview 3D models and export textures.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/xeno131747/unreal-engine-archive-explorer"
+    },
+    {
+      "name": "Delta-0126/unity-game-modding-framework",
+      "stars": 446,
+      "full_text": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Delta-0126/unity-game-modding-framework"
+    },
+    {
+      "name": "wispbyte-28/mesh-network-vpn-windows",
+      "stars": 443,
+      "full_text": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/wispbyte-28/mesh-network-vpn-windows"
+    },
+    {
+      "name": "teakcode837/skyrim-together-multiplayer",
+      "stars": 443,
+      "full_text": "Free open-source Skyrim multiplayer mod for Windows | Play Skyrim Special Edition online with friends",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/teakcode837/skyrim-together-multiplayer"
+    },
+    {
+      "name": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+      "stars": 443,
+      "full_text": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit"
+    },
+    {
+      "name": "umbra527/windows-multi-store-game-launcher",
+      "stars": 442,
+      "full_text": "Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libraries in one desktop app.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/umbra527/windows-multi-store-game-launcher"
+    },
+    {
+      "name": "cirquegilding2943/dont-splash-script-hub",
+      "stars": 442,
+      "full_text": "Dont Splash Script, DONT SPLASH, Dont Splash Script Script GUI, Dont Splash Script",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/cirquegilding2943/dont-splash-script-hub"
+    },
+    {
+      "name": "Pixel20646/vulkan-directx-compatibility-layer",
+      "stars": 441,
+      "full_text": "Open-source Vulkan translation layer for Direct3D 8, 9, 10 and 11 gaming on Linux with Wine compatibility.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Pixel20646/vulkan-directx-compatibility-layer"
+    },
+    {
+      "name": "Nova0684/ffxiv-windows-launcher",
+      "stars": 441,
+      "full_text": "Free open-source FFXIV launcher for Windows with faster login, auto-login, Discord integration and game enhancements.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Nova0684/ffxiv-windows-launcher"
+    },
+    {
+      "name": "Forge2104/subnautica-multiplayer-mod",
+      "stars": 440,
+      "full_text": "Free open-source Subnautica multiplayer mod for cooperative underwater exploration, shared bases, vehicles and survival on Windows.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Forge2104/subnautica-multiplayer-mod"
+    },
+    {
+      "name": "hedgerowriverbed/rustdesk-pro",
+      "stars": 439,
+      "full_text": "Rustdesk, Rustdesk Windows, Rustdesk, RustDesk",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/hedgerowriverbed/rustdesk-pro"
+    },
+    {
+      "name": "Moth34342/openjk-star-wars-jedi-engine",
+      "stars": 439,
+      "full_text": "Open-source Star Wars Jedi Academy and Jedi Outcast game engine for Windows, Linux and macOS",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Moth34342/openjk-star-wars-jedi-engine"
+    },
+    {
+      "name": "nova70-svg/windows-game-mod-manager",
+      "stars": 439,
+      "full_text": "Free open-source Windows game mod manager for organizing, installing and managing Skyrim, Fallout and PC game mods.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/nova70-svg/windows-game-mod-manager"
+    },
+    {
+      "name": "marblekilnwork/metamask-sniper-bot",
+      "stars": 438,
+      "full_text": "Metamask Sniper Bot, Metamask Sniper Bot Windows, Metamask Sniper Bot, MetaMask",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/marblekilnwork/metamask-sniper-bot"
+    },
+    {
+      "name": "vigil-47/unified-game-library-launcher",
+      "stars": 437,
+      "full_text": "Free open-source Windows game library manager and launcher for PC games, emulators, and gaming platforms.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/vigil-47/unified-game-library-launcher"
+    },
+    {
+      "name": "zephyr-85/windows-dlss-fsr-xess-manager",
+      "stars": 436,
+      "full_text": "Free Windows GUI to download, manage, and swap NVIDIA DLSS, AMD FSR, and Intel XeSS game upscaling DLLs.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/zephyr-85/windows-dlss-fsr-xess-manager"
+    },
+    {
+      "name": "neo5415/riot-game-offline-presence-manager",
+      "stars": 435,
+      "full_text": "Free Windows app to appear offline in League of Legends, VALORANT and Legends of Runeterra.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/neo5415/riot-game-offline-presence-manager"
+    },
+    {
+      "name": "nova3168-design/windows-gpu-frame-performance-monitor",
+      "stars": 434,
+      "full_text": "Free Windows GPU and FPS monitoring tool for real-time frame time, latency, CPU and GPU performance analysis.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/nova3168-design/windows-gpu-frame-performance-monitor"
+    },
+    {
+      "name": "willowlab1083/roblox-enhanced-launcher",
+      "stars": 434,
+      "full_text": "Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/willowlab1083/roblox-enhanced-launcher"
+    },
+    {
+      "name": "loop474/league-of-legends-client-toolkit",
+      "stars": 433,
+      "full_text": "Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/loop474/league-of-legends-client-toolkit"
+    },
+    {
+      "name": "rust504/pc-game-save-backup-manager",
+      "stars": 433,
+      "full_text": "Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, and Steam Deck.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/rust504/pc-game-save-backup-manager"
+    },
+    {
+      "name": "vellumkilnwork9432/net-snmp-portable",
+      "stars": 432,
+      "full_text": "net-snmp Net Snmp, Net Snmp, net-snmp, Net Snmp",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/vellumkilnwork9432/net-snmp-portable"
+    }
+  ]
+}
