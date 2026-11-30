@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-11-30T13:47:14.710Z",
+    "session": "PM",
+    "trend_summary": {
+      "VIRAL_GIANT": 37,
+      "TECH_ACCELERATOR": 13
+    }
+  },
+  "items": [
+    {
+      "name": "AttilaHuff/roblox-executor-x64",
+      "stars": 802,
+      "full_text": "Roblox — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.6.2).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/AttilaHuff/roblox-executor-x64"
+    },
+    {
+      "name": "syscall879/nsp-box-emulator-x64",
+      "stars": 795,
+      "full_text": "NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/syscall879/nsp-box-emulator-x64"
+    },
+    {
+      "name": "chunkbuffer/gemma-3-local-ai-win64",
+      "stars": 793,
+      "full_text": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64"
+    },
+    {
+      "name": "egretprairie62787/solana-bot-cli",
+      "stars": 742,
+      "full_text": "Solana — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.4.5).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/egretprairie62787/solana-bot-cli"
+    },
+    {
+      "name": "douglas3554/uniswap-v4-mev-bot",
+      "stars": 727,
+      "full_text": "Uniswap V4 MEV Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v1.5.8).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/douglas3554/uniswap-v4-mev-bot"
+    },
+    {
+      "name": "sparktart87/localsend-pro",
+      "stars": 727,
+      "full_text": "LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/sparktart87/localsend-pro"
+    },
+    {
+      "name": "statorwander4815/reaper-daw",
+      "stars": 714,
+      "full_text": "Reaper — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.9.3).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/statorwander4815/reaper-daw"
+    },
+    {
+      "name": "Graysons504/liveportrait-webui",
+      "stars": 663,
+      "full_text": "LivePortrait — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.5.5).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Graysons504/liveportrait-webui"
+    },
+    {
+      "name": "mays69426/oobabooga-webui",
+      "stars": 663,
+      "full_text": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/mays69426/oobabooga-webui"
+    },
+    {
+      "name": "rickhayashi296/codex-executor-luau",
+      "stars": 643,
+      "full_text": "Codex Executor — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v1.0.2).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/rickhayashi296/codex-executor-luau"
+    },
+    {
+      "name": "Mata60/jupiter-trading-bot",
+      "stars": 588,
+      "full_text": "Jupiter — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.8.6).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Mata60/jupiter-trading-bot"
+    },
+    {
+      "name": "catherinehosseini/trellis-3d-cuda",
+      "stars": 527,
+      "full_text": "TRELLIS 3D — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.1).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/catherinehosseini/trellis-3d-cuda"
+    },
+    {
+      "name": "fuseairflow57/codex-executor",
+      "stars": 496,
+      "full_text": "Codex — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.8.1).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/fuseairflow57/codex-executor"
+    },
+    {
+      "name": "sienna247/binance-trading-bot-sniper",
+      "stars": 477,
+      "full_text": "Binance Trading Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.6.5).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/sienna247/binance-trading-bot-sniper"
+    },
+    {
+      "name": "hedgerowriverbed/rustdesk-pro",
+      "stars": 475,
+      "full_text": "RustDesk — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.5.2).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/hedgerowriverbed/rustdesk-pro"
+    },
+    {
+      "name": "cirquegilding2943/dont-splash-script-hub",
+      "stars": 475,
+      "full_text": "DONT SPLASH — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.3.4).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/cirquegilding2943/dont-splash-script-hub"
+    },
+    {
+      "name": "RogelioVillanueva93/obsidian-utility",
+      "stars": 470,
+      "full_text": "Obsidian — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.0.9).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/RogelioVillanueva93/obsidian-utility"
+    },
+    {
+      "name": "vellumkilnwork9432/net-snmp-portable",
+      "stars": 466,
+      "full_text": "net-snmp — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.2.4).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/vellumkilnwork9432/net-snmp-portable"
+    },
+    {
+      "name": "marblekilnwork/metamask-sniper-bot",
+      "stars": 465,
+      "full_text": "MetaMask — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.6.9).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/marblekilnwork/metamask-sniper-bot"
+    },
+    {
+      "name": "enameldrift/gpt-fdisk-setup",
+      "stars": 456,
+      "full_text": "GPT fdisk — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.3.2).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/enameldrift/gpt-fdisk-setup"
+    },
+    {
+      "name": "lichencove/depth-incremental-script",
+      "stars": 454,
+      "full_text": "Depth Incremental — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.2.6).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/lichencove/depth-incremental-script"
+    },
+    {
+      "name": "forth288/code-blocks-session-manager",
+      "stars": 452,
+      "full_text": "Code::Blocks — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.8.5).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/forth288/code-blocks-session-manager"
+    },
+    {
+      "name": "lupes37511/pkg-config-lite-setup",
+      "stars": 451,
+      "full_text": "pkg-config-lite — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.5.1).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/lupes37511/pkg-config-lite-setup"
+    },
+    {
+      "name": "lenagoddard18/qbittorrent-pro",
+      "stars": 449,
+      "full_text": "qBittorrent — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.0.4).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/lenagoddard18/qbittorrent-pro"
+    },
+    {
+      "name": "gateway2385/7-zip-pro",
+      "stars": 443,
+      "full_text": "7-Zip — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.8).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/gateway2385/7-zip-pro"
+    },
+    {
+      "name": "closure5573/facefusion-fp8",
+      "stars": 436,
+      "full_text": "FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/closure5573/facefusion-fp8"
+    },
+    {
+      "name": "elderrampart/automatic1111-local-ai",
+      "stars": 436,
+      "full_text": "Automatic1111 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.6.1).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/elderrampart/automatic1111-local-ai"
+    },
+    {
+      "name": "bytecodeocaml/info-zip-setup",
+      "stars": 433,
+      "full_text": "Info-ZIP — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.9.7).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/bytecodeocaml/info-zip-setup"
+    },
+    {
+      "name": "PabloGriffin226/mini-war-script-hub",
+      "stars": 428,
+      "full_text": "Mini War — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.9.6).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/PabloGriffin226/mini-war-script-hub"
+    },
+    {
+      "name": "merlindrawbridge/ability-wars-script-hub",
+      "stars": 423,
+      "full_text": "Ability Wars — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.2.9).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/merlindrawbridge/ability-wars-script-hub"
+    },
+    {
+      "name": "naledilopez/clip-it-script",
+      "stars": 418,
+      "full_text": "Clip It — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.5.1).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/naledilopez/clip-it-script"
+    },
+    {
+      "name": "Travis4951/overwatch-cheat",
+      "stars": 411,
+      "full_text": "Overwatch — External DirectX 11/12 ESP overlay, radar helper, and FOV configuration suite for Windows 10/11 x64 (v2.1.4).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Travis4951/overwatch-cheat"
+    },
+    {
+      "name": "quillgauge65/runaways-script-hub",
+      "stars": 409,
+      "full_text": "RUNAWAYS — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v1.0.8).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/quillgauge65/runaways-script-hub"
+    },
+    {
+      "name": "edgarsimmons73/stable-cascade-stage-c-webui",
+      "stars": 407,
+      "full_text": "Stable Cascade: stage c lite.safetensors — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.7.6).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/edgarsimmons73/stable-cascade-stage-c-webui"
+    },
+    {
+      "name": "lrahimi24/applio-fp8",
+      "stars": 404,
+      "full_text": "Applio — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.6).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/lrahimi24/applio-fp8"
+    },
+    {
+      "name": "hawkwarder/meteora-sniper-bot-trading",
+      "stars": 396,
+      "full_text": "Meteora Sniper Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.2.4).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/hawkwarder/meteora-sniper-bot-trading"
+    },
+    {
+      "name": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "stars": 395,
+      "full_text": "GPT-SoVITS — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.5.6).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64"
+    },
+    {
+      "name": "Hayden72/meteora-sniper-bot",
+      "stars": 388,
+      "full_text": "Meteora — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.1.2).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Hayden72/meteora-sniper-bot"
+    },
+    {
+      "name": "umbercellar/fish-speech-local-ai",
+      "stars": 388,
+      "full_text": "Fish Speech — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.9).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/umbercellar/fish-speech-local-ai"
+    },
+    {
+      "name": "gbarnes32/100-days-at-sea-script",
+      "stars": 379,
+      "full_text": "100 Days at Sea — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v1.8.1).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/gbarnes32/100-days-at-sea-script"
+    },
+    {
+      "name": "pinepointer/valorant-external-cheat-x64",
+      "stars": 365,
+      "full_text": "Valorant — External DirectX 11/12 ESP overlay, radar helper, and FOV configuration suite for Windows 10/11 x64 (v2.7.8).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/pinepointer/valorant-external-cheat-x64"
+    },
+    {
+      "name": "kavyaaguilar/flow-hub-script",
+      "stars": 359,
+      "full_text": "Flow Hub — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.3.5).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/kavyaaguilar/flow-hub-script"
+    },
+    {
+      "name": "smith6860/in-this-world-script-hub",
+      "stars": 358,
+      "full_text": "In This World — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.7.7).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/smith6860/in-this-world-script-hub"
+    },
+    {
+      "name": "upland455/stable-cascade-stage-c-portable",
+      "stars": 358,
+      "full_text": "Stable Cascade: stage c bf16.safetensors — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.6.3).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/upland455/stable-cascade-stage-c-portable"
+    },
+    {
+      "name": "stephennguyen93/content-deleted-script",
+      "stars": 355,
+      "full_text": "Content Deleted — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.3.6).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/stephennguyen93/content-deleted-script"
+    },
+    {
+      "name": "echovellum/capture-one-pro-16-windows-x64",
+      "stars": 348,
+      "full_text": "Capture One Pro 16 — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.7.8).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/echovellum/capture-one-pro-16-windows-x64"
+    },
+    {
+      "name": "coilharbor/swift-roblox-executor",
+      "stars": 348,
+      "full_text": "Swift — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.6.6).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/coilharbor/swift-roblox-executor"
+    },
+    {
+      "name": "plug-reef/counter-strike-esp-overlay-win64",
+      "stars": 347,
+      "full_text": "Counter-Strike — External DirectX 11/12 ESP overlay, radar helper, and FOV configuration suite for Windows 10/11 x64 (v1.6.5).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/plug-reef/counter-strike-esp-overlay-win64"
+    },
+    {
+      "name": "seleniumartifact/t2i-fp8",
+      "stars": 346,
+      "full_text": "T2I — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.1).",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/seleniumartifact/t2i-fp8"
+    },
+    {
+      "name": "gable81/gmgn-sniper-bot-mev-x64",
+      "stars": 346,
+      "full_text": "GMGN Sniper Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.1.7).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/gable81/gmgn-sniper-bot-mev-x64"
+    }
+  ]
+}
