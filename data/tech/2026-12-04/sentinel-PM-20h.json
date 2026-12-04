@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-04T20:34:54.512Z",
+    "session": "PM",
+    "trend_summary": {
+      "VIRAL_GIANT": 7,
+      "TECH_ACCELERATOR": 6,
+      "CODE_LEVERAGE": 6,
+      "TALENT_GROWTH": 1,
+      "VIRAL_UNCATEGORIZED": 24,
+      "CAREER_MOVES": 2,
+      "CORE_PRAGMATISM": 3,
+      "KNOWLEDGE_BASE": 4
+    }
+  },
+  "items": [
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "stars": 786,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "name": "RX-003/g1-multiline-research",
+      "stars": 628,
+      "full_text": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/RX-003/g1-multiline-research"
+    },
+    {
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "stars": 267,
+      "full_text": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+    },
+    {
+      "name": "ForceCarpenterHearth/freellmapi-hub",
+      "stars": 212,
+      "full_text": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub"
+    },
+    {
+      "name": "AvalancheTurkey/Claude-BugHunter-Lite",
+      "stars": 210,
+      "full_text": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite"
+    },
+    {
+      "name": "Spymcconnector/hyperframes-studio-plus",
+      "stars": 210,
+      "full_text": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets and batch export.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Spymcconnector/hyperframes-studio-plus"
+    },
+    {
+      "name": "scarletdonorhovel/kiri-agent-extended",
+      "stars": 210,
+      "full_text": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended"
+    },
+    {
+      "name": "CityChampionBoutique/orca-community",
+      "stars": 210,
+      "full_text": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/CityChampionBoutique/orca-community"
+    },
+    {
+      "name": "brickpigeonport/LocalSend-Connect",
+      "stars": 210,
+      "full_text": "Enhanced community fork of LocalSend — cross-platform AirDrop-style file sharing over the local network, with folders-first transfers, send queues and a rebuilt portable Windows app.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/brickpigeonport/LocalSend-Connect"
+    },
+    {
+      "name": "NinjaStation/phonebox-pro",
+      "stars": 209,
+      "full_text": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/NinjaStation/phonebox-pro"
+    },
+    {
+      "name": "blizzardmitemode56/VIctory-Plus",
+      "stars": 208,
+      "full_text": "Community fork of VIctory — the Xbox Series compatibility layer that runs your own game dumps natively on PC. Extra GPU paths, wider controller support and portable builds.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/blizzardmitemode56/VIctory-Plus"
+    },
+    {
+      "name": "Beingmogutter/t3code-extended",
+      "stars": 208,
+      "full_text": "Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Beingmogutter/t3code-extended"
+    },
+    {
+      "name": "SailmakerSave/portwatch-vi-toolkit",
+      "stars": 208,
+      "full_text": "Community fork of portwatch-vi — daily tracking of GTA VI PC recompilation and emulation efforts, shipped as a portable desktop tracker with offline cache and release notifications.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/SailmakerSave/portwatch-vi-toolkit"
+    },
+    {
+      "name": "Tracktercharge/RustyFiles-X",
+      "stars": 208,
+      "full_text": "Community fork of RustyFiles — a fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders and Quick Look-style previews, with a plugin system and portable build.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Tracktercharge/RustyFiles-X"
+    },
+    {
+      "name": "Boltdiaqueduct/VoiceStudio-Local",
+      "stars": 207,
+      "full_text": "Community fork of VoiceStudio — the fully-local, open-source ElevenLabs alternative: voice cloning, dubbing, transcription and audiobooks in 646 languages, packaged as a portable Windows app with bundled models.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Boltdiaqueduct/VoiceStudio-Local"
+    },
+    {
+      "name": "qubitsolana/solanaqubit",
+      "stars": 147,
+      "full_text": "Solana Qubit payment backend, protected vault programs, and client SDK.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/qubitsolana/solanaqubit"
+    },
+    {
+      "name": "manemaidinferno/phoneport-scrcpy-gui",
+      "stars": 106,
+      "full_text": "Free, open-source scrcpy GUI: mirror and control your Android phone from Windows, macOS or Linux. 35 ms latency, 120 fps, audio, wireless QR pairing, APK install, no root.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/manemaidinferno/phoneport-scrcpy-gui"
+    },
+    {
+      "name": "Axial-Compute/runout",
+      "stars": 105,
+      "full_text": "Double-precision GPU clearance, swept disassembly, and wall-thickness verification for CAD assemblies, with direct triangle-mesh contact for MuJoCo Warp.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Axial-Compute/runout"
+    },
+    {
+      "name": "SquadWeaverTrek/fortnite-fps-booster",
+      "stars": 90,
+      "full_text": "Free, open-source Fortnite FPS booster for Windows: picks the rendering mode and graphics settings for your PC, pre-compiles shaders to fix stutter, benchmarks 1% lows. One-click restore.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SquadWeaverTrek/fortnite-fps-booster"
+    },
+    {
+      "name": "SamG-Coder/SmartImposter-WebGPU",
+      "stars": 77,
+      "full_text": "Millions of trees in a browser: the SmartImposter forest in WebGPU from Rust/WASM, measured against the desktop ray tracer",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SamG-Coder/SmartImposter-WebGPU"
+    }
+  ]
+}
