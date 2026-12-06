@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-06T13:27:01.080Z",
+    "session": "PM",
+    "trend_summary": {
+      "VIRAL_GIANT": 5,
+      "VIRAL_UNCATEGORIZED": 22,
+      "TECH_ACCELERATOR": 5,
+      "CORE_PRAGMATISM": 2,
+      "CAREER_MOVES": 1,
+      "TALENT_GROWTH": 1
+    }
+  },
+  "items": [
+    {
+      "name": "gamingwithhomie/larp",
+      "stars": 2847,
+      "full_text": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/gamingwithhomie/larp"
+    },
+    {
+      "name": "vercel-labs/tui",
+      "stars": 381,
+      "full_text": "Fast terminal apps in TypeScript, compiled to native",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/vercel-labs/tui"
+    },
+    {
+      "name": "naziraseraezra/Gta6-port",
+      "stars": 320,
+      "full_text": "Fork of KytyPS5 focused on running GTA 6 on PC. Persistent shader cache, async compilation, lean Vulkan 1.3 renderer and frame pacing deliver sustained 147+ FPS on high-end hardware. Windows 10/11, SSD required. Performance, balanced and quality presets included.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/naziraseraezra/Gta6-port"
+    },
+    {
+      "name": "BilibiliSponsorBlock/plugin",
+      "stars": 248,
+      "full_text": "小电视空降助手（Re 复活版？）",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/BilibiliSponsorBlock/plugin"
+    },
+    {
+      "name": "nazribenla/jastxmarket",
+      "stars": 213,
+      "full_text": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/nazribenla/jastxmarket"
+    },
+    {
+      "name": "Onyxoacolander/ai-image-upscaler",
+      "stars": 179,
+      "full_text": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Onyxoacolander/ai-image-upscaler"
+    },
+    {
+      "name": "Naturalaireckon36/kaspa-gpu-miner",
+      "stars": 178,
+      "full_text": "Fast GPU miner for Kaspa (KAS) with a simple Windows GUI. Supports NVIDIA and AMD cards out of the box, no config files needed.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Naturalaireckon36/kaspa-gpu-miner"
+    },
+    {
+      "name": "DiamondGrackle/crypto-arbitrage-scanner",
+      "stars": 177,
+      "full_text": "Cross exchange arbitrage scanner for Binance, Bybit, KuCoin and Gate. Finds price gaps in real time and shows the spread after fees. Windows desktop app.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/DiamondGrackle/crypto-arbitrage-scanner"
+    },
+    {
+      "name": "mogons/post-quantum-cryptography-rs",
+      "stars": 120,
+      "full_text": "Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/mogons/post-quantum-cryptography-rs"
+    },
+    {
+      "name": "Cityclihonor/PumpFun-Sniper-Portable",
+      "stars": 101,
+      "full_text": "Pump.fun Sniper Bot is a portable Windows utility for managing local profiles and accessing an optional overlay with remappable hotkeys.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Cityclihonor/PumpFun-Sniper-Portable"
+    },
+    {
+      "name": "Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO",
+      "stars": 63,
+      "full_text": "PS3 to PS5 Recompiler Studio | Windows game preparation tool by Michele Media, powered by the PS3 to PS5 LLVM RPCS3 Recompiler core.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO"
+    },
+    {
+      "name": "dreadcraftteam/left4dead2_src",
+      "stars": 42,
+      "full_text": "Leaked source code of L4D engine branch",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/dreadcraftteam/left4dead2_src"
+    }
+  ]
+}
