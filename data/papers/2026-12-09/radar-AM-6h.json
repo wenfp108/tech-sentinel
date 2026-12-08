@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-09T06:57:34.372Z",
+    "total_captured": 27,
+    "TRENDING_DIRECTIONS": [
+      "Generative grammar (Heat:390)",
+      "Transformer (Heat:310)",
+      "Willingness to pay (Heat:310)",
+      "Focus (optics) (Heat:310)",
+      "Voltage (Heat:310)"
+    ],
+    "strategy_summary": {
+      "AI_CORE": 10,
+      "BIO_REVOLUTION": 11,
+      "PARADIGM_SHIFT": 6,
+      "NEXT_COMPUTING": 8
+    }
+  },
+  "items": [
+    {
+      "title": "Using LLMs for market research",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Quantitative Marketing and Economics",
+      "metrics": {
+        "citations": 309,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://doi.org/10.2139/ssrn.4395751",
+      "reason": "Velocity: 309 citations",
+      "publication_date": "2026-12-01"
+    },
+    {
+      "title": "Machine Unlearning: A Comprehensive Survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 122,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3863934?download=true",
+      "reason": "Velocity: 122 citations",
+      "publication_date": "2026-12-01"
+    },
+    {
+      "title": "A Comprehensive Survey on Spectral Clustering with Graph Structure Learning",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 113,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3830078?download=true",
+      "reason": "Velocity: 113 citations",
+      "publication_date": "2026-12-04"
+    },
+    {
+      "title": "Strong constraints on Higgsino dark matter from solar capture",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 108,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://arxiv.org/pdf/2609.02775",
+      "reason": "Velocity: 108 citations",
+      "publication_date": "2026-12-02"
+    },
+    {
+      "title": "GraphInstruct: empowering large language models with graph understanding and reasoning capability",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Frontiers of Computer Science",
+      "metrics": {
+        "citations": 101,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2403.04483",
+      "reason": "Velocity: 101 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Methods",
+      "metrics": {
+        "citations": 97,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2509.23426",
+      "reason": "Velocity: 97 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Quantizing local holomorphic field theories on twistor space",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "SciPost Physics",
+      "metrics": {
+        "citations": 88,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.21468/scipostphys.21.6.148",
+      "reason": "Velocity: 88 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Training Machine Learning Models at the Edge: A Survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Intelligent Systems and Technology",
+      "metrics": {
+        "citations": 63,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3848509",
+      "reason": "Velocity: 63 citations",
+      "publication_date": "2026-12-02"
+    },
+    {
+      "title": "Stochastic Runge-Kutta Methods: Provable Acceleration of Diffusion Models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Journal of the American Statistical Association",
+      "metrics": {
+        "citations": 49,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2410.04760",
+      "reason": "Velocity: 49 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Prompt stability scoring for text annotation with large language models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Political Science Research and Methods",
+      "metrics": {
+        "citations": 49,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2ED0A96EEF511F1A79C3F00F8BA126EB/S2049847026101599a.pdf/div-class-title-prompt-stability-scoring-for-text-annotation-with-large-language-models-div.pdf",
+      "reason": "Velocity: 49 citations",
+      "publication_date": "2026-12-03"
+    },
+    {
+      "title": "Constraints on cosmology and baryonic feedback with a joint analysis of Dark Energy Survey Year 3 lensing data and ACT DR6 thermal Sunyaev-Zel’dovich effect observations",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical review. D/Physical review. D.",
+      "metrics": {
+        "citations": 45,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://arxiv.org/pdf/2506.07432",
+      "reason": "Velocity: 45 citations",
+      "publication_date": "2026-12-01"
+    },
+    {
+      "title": "ReasonGen-R1: CoT for Autoregressive Image generation models through SFT and RL",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Transactions on machine learning research",
+      "metrics": {
+        "citations": 40,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://openreview.net/forum?id=YnZJXGd1S7",
+      "reason": "Velocity: 40 citations",
+      "publication_date": "2026-12-01"
+    },
+    {
+      "title": "From Hallucination to Reliability: Generative Modeling and the Structure of Scientific Inference",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Philosophy of Science",
+      "metrics": {
+        "citations": 38,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/03978A1827F7177FE380D84142688A11/S0031824826103134a.pdf/div-class-title-from-hallucination-to-reliability-generative-modeling-and-the-structure-of-scientific-inference-div.pdf",
+      "reason": "Velocity: 38 citations",
+      "publication_date": "2026-12-01"
+    },
+    {
+      "title": "Following the state of an evaporating charged black hole into the quantum gravity regime",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Journal of High Energy Physics",
+      "metrics": {
+        "citations": 36,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://link.springer.com/content/pdf/10.1007/JHEP12(2026)037.pdf",
+      "reason": "Velocity: 36 citations",
+      "publication_date": "2026-12-03"
+    },
+    {
+      "title": "AI and the future of academic peer review",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Patterns",
+      "metrics": {
+        "citations": 36,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.cell.com/patterns/pdf/S2666-3899(26)00260-6.pdf",
+      "reason": "Velocity: 36 citations",
+      "publication_date": "2026-12-01"
+    },
+    {
+      "title": "Clearing up the Strong C P problem",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical review. D/Physical review. D.",
+      "metrics": {
+        "citations": 34,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1103/mvlz-nzpp",
+      "reason": "Velocity: 34 citations",
+      "publication_date": "2026-12-01"
+    },
+    {
+      "title": "Mitochondrial mutation, drift and selection during human development and aging",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Genetics",
+      "metrics": {
+        "citations": 33,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41588-026-02858-7.pdf",
+      "reason": "Velocity: 33 citations",
+      "publication_date": "2026-12-02"
+    },
+    {
+      "title": "Quantum simulation of the Sachdev-Ye-Kitaev model using time-dependent disorder in optical cavities",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 31,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2411.17802",
+      "reason": "Velocity: 31 citations",
+      "publication_date": "2026-12-03"
+    },
+    {
+      "title": "Dynamics and stability of U(1) spin liquids beyond mean-field theory: Triangular-lattice J 1 – J 2 Heisenberg model",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical review. B./Physical review. B",
+      "metrics": {
+        "citations": 30,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2503.13831",
+      "reason": "Velocity: 30 citations",
+      "publication_date": "2026-12-01"
+    },
+    {
+      "title": "Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Frontiers of Computer Science",
+      "metrics": {
+        "citations": 29,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://link.springer.com/content/pdf/10.1007/s11704-026-51590-2.pdf",
+      "reason": "Velocity: 29 citations",
+      "publication_date": "2026-12-07"
+    }
+  ]
+}
