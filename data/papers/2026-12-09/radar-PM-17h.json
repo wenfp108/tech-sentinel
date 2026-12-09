@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-09T17:08:40.584Z",
+    "total_captured": 28,
+    "TRENDING_DIRECTIONS": [
+      "Graph (Heat:242)",
+      "Knowledge representation and reasoning (Heat:153)",
+      "Natural (archaeology) (Heat:118)",
+      "Cluster analysis (Heat:114)",
+      "Spectral clustering (Heat:114)"
+    ],
+    "strategy_summary": {
+      "PARADIGM_SHIFT": 5,
+      "BIO_REVOLUTION": 10,
+      "AI_CORE": 8,
+      "NEXT_COMPUTING": 10
+    }
+  },
+  "items": [
+    {
+      "title": "A Comprehensive Survey on Spectral Clustering with Graph Structure Learning",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 113,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3830078?download=true",
+      "reason": "Velocity: 113 citations",
+      "publication_date": "2026-12-04"
+    },
+    {
+      "title": "Strong constraints on Higgsino dark matter from solar capture",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 108,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://arxiv.org/pdf/2609.02775",
+      "reason": "Velocity: 108 citations",
+      "publication_date": "2026-12-02"
+    },
+    {
+      "title": "GraphInstruct: empowering large language models with graph understanding and reasoning capability",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Frontiers of Computer Science",
+      "metrics": {
+        "citations": 101,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2403.04483",
+      "reason": "Velocity: 101 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Methods",
+      "metrics": {
+        "citations": 97,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2509.23426",
+      "reason": "Velocity: 97 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Quantizing local holomorphic field theories on twistor space",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "SciPost Physics",
+      "metrics": {
+        "citations": 88,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.21468/scipostphys.21.6.148",
+      "reason": "Velocity: 88 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Training Machine Learning Models at the Edge: A Survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Intelligent Systems and Technology",
+      "metrics": {
+        "citations": 63,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3848509",
+      "reason": "Velocity: 63 citations",
+      "publication_date": "2026-12-02"
+    },
+    {
+      "title": "Stochastic Runge-Kutta Methods: Provable Acceleration of Diffusion Models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Journal of the American Statistical Association",
+      "metrics": {
+        "citations": 49,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2410.04760",
+      "reason": "Velocity: 49 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Prompt stability scoring for text annotation with large language models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Political Science Research and Methods",
+      "metrics": {
+        "citations": 49,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2ED0A96EEF511F1A79C3F00F8BA126EB/S2049847026101599a.pdf/div-class-title-prompt-stability-scoring-for-text-annotation-with-large-language-models-div.pdf",
+      "reason": "Velocity: 49 citations",
+      "publication_date": "2026-12-03"
+    },
+    {
+      "title": "Following the state of an evaporating charged black hole into the quantum gravity regime",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Journal of High Energy Physics",
+      "metrics": {
+        "citations": 36,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://link.springer.com/content/pdf/10.1007/JHEP12(2026)037.pdf",
+      "reason": "Velocity: 36 citations",
+      "publication_date": "2026-12-03"
+    },
+    {
+      "title": "Mitochondrial mutation, drift and selection during human development and aging",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Genetics",
+      "metrics": {
+        "citations": 33,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41588-026-02858-7.pdf",
+      "reason": "Velocity: 33 citations",
+      "publication_date": "2026-12-02"
+    },
+    {
+      "title": "Quantum simulation of the Sachdev-Ye-Kitaev model using time-dependent disorder in optical cavities",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 31,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2411.17802",
+      "reason": "Velocity: 31 citations",
+      "publication_date": "2026-12-03"
+    },
+    {
+      "title": "Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Frontiers of Computer Science",
+      "metrics": {
+        "citations": 29,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://link.springer.com/content/pdf/10.1007/s11704-026-51590-2.pdf",
+      "reason": "Velocity: 29 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "A Conceptual Framework for Context-Aware Data Curation in Fine-Tuning Pipelines",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "INTERNATIONAL JOURNAL OF ENGINEERING AND MODERN TECHNOLOGY",
+      "metrics": {
+        "citations": 28,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.56201/ijemt.v10.no11.2024.pg197.228",
+      "reason": "Velocity: 28 citations",
+      "publication_date": "2026-12-02"
+    },
+    {
+      "title": "Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Chemical Biology",
+      "metrics": {
+        "citations": 27,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.biorxiv.org/content/biorxiv/early/2025/03/19/2025.03.19.644003.full.pdf",
+      "reason": "Velocity: 27 citations",
+      "publication_date": "2026-12-04"
+    },
+    {
+      "title": "Gravitational Raman Scattering: A Systematic Toolkit for Tidal Effects in General Relativity",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review X",
+      "metrics": {
+        "citations": 27,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION",
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1103/rzbt-glhr",
+      "reason": "Velocity: 27 citations",
+      "publication_date": "2026-12-03"
+    },
+    {
+      "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Methods",
+      "metrics": {
+        "citations": 25,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41592-026-03313-5.pdf",
+      "reason": "Velocity: 25 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Foundation models need digital twin representations",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Communications AI & Computing",
+      "metrics": {
+        "citations": 25,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://www.nature.com/articles/s44488-026-00028-6.pdf",
+      "reason": "Velocity: 25 citations",
+      "publication_date": "2026-12-03"
+    },
+    {
+      "title": "A Survey of Deep Learning Based Software Refactoring",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 23,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3849693",
+      "reason": "Velocity: 23 citations",
+      "publication_date": "2026-12-02"
+    },
+    {
+      "title": "Autism genes converge on excitatory neurogenesis, implicating RNA-binding proteins and microtubule biology",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Translational Psychiatry",
+      "metrics": {
+        "citations": 22,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41398-026-04313-x_reference.pdf",
+      "reason": "Velocity: 22 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Flag at origin: a modular fault-tolerant preparation for CSS codes",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Communications",
+      "metrics": {
+        "citations": 22,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://www.nature.com/articles/s41467-026-79483-9_reference.pdf",
+      "reason": "Velocity: 22 citations",
+      "publication_date": "2026-12-03"
+    }
+  ]
+}

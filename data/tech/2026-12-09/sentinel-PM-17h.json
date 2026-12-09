@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-09T17:08:38.638Z",
+    "session": "PM",
+    "trend_summary": {
+      "KNOWLEDGE_BASE": 6,
+      "VIRAL_GIANT": 5,
+      "CODE_LEVERAGE": 3,
+      "TECH_ACCELERATOR": 6,
+      "VIRAL_UNCATEGORIZED": 26,
+      "TALENT_GROWTH": 8,
+      "CAREER_MOVES": 1
+    }
+  },
+  "items": [
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 1974,
+      "full_text": "Curated list of awesome Claude trading resources.",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "bunnymarcus/nano-banana-3-api",
+      "stars": 777,
+      "full_text": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api"
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "stars": 343,
+      "full_text": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/erkamyaman/sleepytoken"
+    },
+    {
+      "name": "veristack-ai/face-recognition-api-javascript",
+      "stars": 244,
+      "full_text": "Face recognition API examples for Node.js: face matching (1:1), face search (1:N), face login, liveness detection and age screening, with a browser demo.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/veristack-ai/face-recognition-api-javascript"
+    },
+    {
+      "name": "veristack-ai/id-document-verification-api-javascript",
+      "stars": 242,
+      "full_text": "ID document verification API examples for Node.js: OCR, MRZ and barcode reading, document liveness and ID + selfie verification, with a browser demo.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/veristack-ai/id-document-verification-api-javascript"
+    },
+    {
+      "name": "veristack-ai/id-document-verification-api-python",
+      "stars": 241,
+      "full_text": "ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness, ID + selfie verification and CSV batch export.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/veristack-ai/id-document-verification-api-python"
+    },
+    {
+      "name": "veristack-ai/face-recognition-api-python",
+      "stars": 241,
+      "full_text": "Face recognition API examples for Python: face matching (1:1), face search (1:N), face login, liveness detection and age screening, with a browser demo.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/veristack-ai/face-recognition-api-python"
+    },
+    {
+      "name": "veristack-ai/synthetic-test-documents-api-python",
+      "stars": 241,
+      "full_text": "Synthetic test document API examples for Python: generate fictional, watermarked test IDs for KYC QA.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/veristack-ai/synthetic-test-documents-api-python"
+    },
+    {
+      "name": "veristack-ai/synthetic-test-documents-api-javascript",
+      "stars": 241,
+      "full_text": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/veristack-ai/synthetic-test-documents-api-javascript"
+    },
+    {
+      "name": "weightspacelabs/theta",
+      "stars": 232,
+      "full_text": "Theta - a foundation model of neural networks",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/weightspacelabs/theta"
+    },
+    {
+      "name": "rettasechar1975/genshin-impact-featherkey-overlay",
+      "stars": 106,
+      "full_text": "Automation overlay for Genshin Impact: auto pickup, dialogue skip, auto domain, fishing, gather routes and artifact salvage. Computer vision only, Windows.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/rettasechar1975/genshin-impact-featherkey-overlay"
+    },
+    {
+      "name": "tulitepar1986/genshin-impact-starsift-scanner",
+      "stars": 103,
+      "full_text": "Artifact and inventory scanner for Genshin Impact: reads artifacts, characters, talents, weapons and materials from the game window via OCR and exports one GOOD JSON file. Windows.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/tulitepar1986/genshin-impact-starsift-scanner"
+    },
+    {
+      "name": "ricteresart1972/mnemonest",
+      "stars": 97,
+      "full_text": "Smart flashcards for Windows: an adaptive memory model brings every card back right before you forget it. Cloze, image and audio cards, offline.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ricteresart1972/mnemonest"
+    }
+  ]
+}
