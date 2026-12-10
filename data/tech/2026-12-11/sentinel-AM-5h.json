@@ -1,0 +1,384 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-11T05:50:26.589Z",
+    "session": "AM",
+    "trend_summary": {
+      "CORE_PRAGMATISM": 4,
+      "CAREER_MOVES": 1,
+      "VIRAL_GIANT": 20,
+      "CODE_LEVERAGE": 3,
+      "TECH_ACCELERATOR": 10,
+      "TALENT_GROWTH": 5,
+      "VIRAL_UNCATEGORIZED": 12,
+      "KNOWLEDGE_BASE": 1
+    }
+  },
+  "items": [
+    {
+      "name": "tiann/iDroid",
+      "stars": 4596,
+      "full_text": "Open an app. You're in iOS.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "stars": 2989,
+      "full_text": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "tags": [
+        "CAREER_MOVES",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 1567,
+      "full_text": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "facebookresearch/universal-brain",
+      "stars": 1080,
+      "full_text": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/facebookresearch/universal-brain"
+    },
+    {
+      "name": "anomalyco/tear",
+      "stars": 580,
+      "full_text": "Deterministic simulation and model-based testing. Verify your code.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "name": "maobao-ai/banana3-25d-parallax",
+      "stars": 492,
+      "full_text": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 449,
+      "full_text": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "haskaomni/koma-rig",
+      "stars": 329,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/haskaomni/koma-rig"
+    },
+    {
+      "name": "marselnenaj/tachyon",
+      "stars": 327,
+      "full_text": "A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/marselnenaj/tachyon"
+    },
+    {
+      "name": "eltirera1986/tumblewick-sim",
+      "stars": 298,
+      "full_text": "Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/eltirera1986/tumblewick-sim"
+    },
+    {
+      "name": "reutalmodil1979/clayvane-sculpt",
+      "stars": 297,
+      "full_text": "Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click voxel remesh in one sidebar tab for faster, cleaner digital sculpting.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/reutalmodil1979/clayvane-sculpt"
+    },
+    {
+      "name": "orkeveli1976/thicketry-scatter",
+      "stars": 291,
+      "full_text": "Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered brush, density masks by slope, height and trail, layer presets and one-click bake to real geometry.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/orkeveli1976/thicketry-scatter"
+    },
+    {
+      "name": "rehihyne1982/cowlick-hair",
+      "stars": 291,
+      "full_text": "Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaways, and finish with a ready Principled Hair shader and color presets.",
+      "tags": [
+        "TALENT_GROWTH",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/rehihyne1982/cowlick-hair"
+    },
+    {
+      "name": "lipszuperna1977/quadloom-retopo",
+      "stars": 290,
+      "full_text": "Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and mesh cleanup in one 3D Viewport panel. Turn a heavy sculpt into a clean, game-ready quad mesh with good edge flow.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/lipszuperna1977/quadloom-retopo"
+    },
+    {
+      "name": "gnomisunpu1979/dollyard-camera",
+      "stars": 289,
+      "full_text": "Camera toolkit for Blender: build dolly track and crane rigs, add handheld camera shake, manage numbered shots with camera switching, animate rack focus and calculate depth of field from one sidebar tab.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/gnomisunpu1979/dollyard-camera"
+    },
+    {
+      "name": "glycanprenac1987/dota-2-lanecall-overlay",
+      "stars": 288,
+      "full_text": "Timer overlay for Dota 2: rune, stack, Roshan, Aegis, Tormentor and glyph timers with voice calls, plus draft and item hints. Official game feed, Windows.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/glycanprenac1987/dota-2-lanecall-overlay"
+    },
+    {
+      "name": "preswithddragom1987/league-of-legends-queuehawk-tracker",
+      "stars": 288,
+      "full_text": "Real-time lobby tracker for League of Legends: auto-accept, auto pick and ban, live ranks and recent win rates for all 10 players, premade detection, player tags and respawn overlays. Windows companion, no game files touched.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/preswithddragom1987/league-of-legends-queuehawk-tracker"
+    },
+    {
+      "name": "quirucanne1971/dota-2-hourwarden-timer",
+      "stars": 287,
+      "full_text": "Objective timers for Dota 2 with voice alerts and an always-on-top overlay. Runes, stacks, lotus, Roshan and Tormentor, synced to the match clock via Game State Integration. Windows.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/quirucanne1971/dota-2-hourwarden-timer"
+    },
+    {
+      "name": "taiparcufel1972/dota-2-wardcall-overlay",
+      "stars": 287,
+      "full_text": "Real-time timer overlay for Dota 2: rune, lotus, stack, Roshan and Aegis timers with spoken calls, a draft helper and item and skill hints. Windows.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/taiparcufel1972/dota-2-wardcall-overlay"
+    },
+    {
+      "name": "italreustan1980/escape-from-tarkov-quietfuse-tracker",
+      "stars": 285,
+      "full_text": "Raid tracker for Escape from Tarkov: match found and raid start alerts, raid, runthrough and Scav timers, automatic task sync, map position and Goon reports. Reads game logs only.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/italreustan1980/escape-from-tarkov-quietfuse-tracker"
+    },
+    {
+      "name": "rodelsverse1973/path-of-exile-2-shardlens-overlay",
+      "stars": 282,
+      "full_text": "Price check overlay for Path of Exile 2: press Ctrl+D on any item for live trade prices, stat filters, waystone mod check and bulk currency exchange. Windows.",
+      "tags": [
+        "TALENT_GROWTH",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/rodelsverse1973/path-of-exile-2-shardlens-overlay"
+    },
+    {
+      "name": "Jaciezyt/bot-avatar",
+      "stars": 265,
+      "full_text": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Jaciezyt/bot-avatar"
+    },
+    {
+      "name": "FaceOnLive/Face-Liveness-Detection-SDK-Windows",
+      "stars": 258,
+      "full_text": "On-premise face liveness detection (face anti-spoofing) server for Windows. Passive, single-image presentation attack detection for photos, screen replays and masks. REST API. FaceOnLive.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows"
+    },
+    {
+      "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
+      "stars": 257,
+      "full_text": "React Native module for on-device face recognition and passive liveness detection on Android and iOS. Offline, no cloud. FaceOnLive.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
+    },
+    {
+      "name": "AabyssZG/NemesIIS-CVE-2026-142748",
+      "stars": 241,
+      "full_text": "NemesIIS-CVE-2026-142748-Exploit",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748"
+    },
+    {
+      "name": "lxe/inference-optimization",
+      "stars": 232,
+      "full_text": "A Markdown-first library of inference optimization techniques, with ranked search and a read-only API.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/lxe/inference-optimization"
+    },
+    {
+      "name": "Jaksenc/icon-design",
+      "stars": 218,
+      "full_text": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Jaksenc/icon-design"
+    },
+    {
+      "name": "DeepNeuron/open-recursion",
+      "stars": 209,
+      "full_text": "An open-source framework for recursive self-improvement, verifiable intelligence evolution, and autonomous scientific discovery. Toward recursive superintelligence. Human–AI coevolution, mutual flourishing, epistemic dignity, preserved agency, and non-coercion. Nobody gets root.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/DeepNeuron/open-recursion"
+    },
+    {
+      "name": "egoist/motionscript",
+      "stars": 194,
+      "full_text": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/egoist/motionscript"
+    },
+    {
+      "name": "SecFathy/instinct-opencode-gateway",
+      "stars": 131,
+      "full_text": "OpenAI-compatible gateway that exposes the Instinct Telegram bot as a model for OpenCode",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SecFathy/instinct-opencode-gateway"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 123,
+      "full_text": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "todo-laterx/zalux-r",
+      "stars": 121,
+      "full_text": "Zalux — Native GPU-accelerated Rust desktop client (GPUI) for Linux, Windows & macOS",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/todo-laterx/zalux-r"
+    },
+    {
+      "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
+      "stars": 121,
+      "full_text": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab"
+    },
+    {
+      "name": "sahib453/WinMac",
+      "stars": 117,
+      "full_text": "Run an Xbox Series title you own on Apple Silicon Macs: native Metal backend, CrossOver Wine, Rosetta 2",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/sahib453/WinMac"
+    },
+    {
+      "name": "BadgeFlamingo/tarkov-fps-fix",
+      "stars": 117,
+      "full_text": "Free, open-source FPS booster and stutter fix for Escape from Tarkov on Windows: per-map graphics presets for Streets of Tarkov and Lighthouse, PostFX tuning, RAM and CPU options, built-in benchmark. One-click restore.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/BadgeFlamingo/tarkov-fps-fix"
+    },
+    {
+      "name": "Manevoappraise/TanStack-AI-SDK",
+      "stars": 116,
+      "full_text": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Manevoappraise/TanStack-AI-SDK"
+    }
+  ]
+}
