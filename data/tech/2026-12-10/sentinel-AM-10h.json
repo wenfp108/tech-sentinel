@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-10T10:11:07.578Z",
+    "session": "AM",
+    "trend_summary": {
+      "VIRAL_GIANT": 9,
+      "TECH_ACCELERATOR": 8,
+      "CODE_LEVERAGE": 1,
+      "VIRAL_UNCATEGORIZED": 26,
+      "TALENT_GROWTH": 5,
+      "CORE_PRAGMATISM": 1,
+      "KNOWLEDGE_BASE": 2
+    }
+  },
+  "items": [
+    {
+      "name": "tiann/iDroid",
+      "stars": 1664,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "BladesmithNote/DolphinPro",
+      "stars": 595,
+      "full_text": "Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a portable package.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/BladesmithNote/DolphinPro"
+    },
+    {
+      "name": "fiendpelicanmarch/OllamaDesktop",
+      "stars": 592,
+      "full_text": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/fiendpelicanmarch/OllamaDesktop"
+    },
+    {
+      "name": "RapidMartinRenew/XMRigEnhanced",
+      "stars": 589,
+      "full_text": "Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Monero and RandomX.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/RapidMartinRenew/XMRigEnhanced"
+    },
+    {
+      "name": "RollerWarehouse/YuzuEnhanced",
+      "stars": 588,
+      "full_text": "Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets and portable mode.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/RollerWarehouse/YuzuEnhanced"
+    },
+    {
+      "name": "swarmbaserecord93/FreqtradeEnhanced",
+      "stars": 587,
+      "full_text": "Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strategies and dry-run mode.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/swarmbaserecord93/FreqtradeEnhanced"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 473,
+      "full_text": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "facebookresearch/universal-brain",
+      "stars": 406,
+      "full_text": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/facebookresearch/universal-brain"
+    },
+    {
+      "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
+      "stars": 258,
+      "full_text": "React Native module for on-device face recognition and passive liveness detection on Android and iOS. Offline, no cloud. FaceOnLive.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
+    },
+    {
+      "name": "FaceOnLive/Face-Liveness-Detection-SDK-Windows",
+      "stars": 258,
+      "full_text": "On-premise face liveness detection (face anti-spoofing) server for Windows. Passive, single-image presentation attack detection for photos, screen replays and masks. REST API. FaceOnLive.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows"
+    },
+    {
+      "name": "marselnenaj/tachyon",
+      "stars": 232,
+      "full_text": "A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/marselnenaj/tachyon"
+    },
+    {
+      "name": "haskaomni/koma-rig",
+      "stars": 232,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/haskaomni/koma-rig"
+    },
+    {
+      "name": "egoist/motionscript",
+      "stars": 148,
+      "full_text": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/egoist/motionscript"
+    },
+    {
+      "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
+      "stars": 118,
+      "full_text": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab"
+    },
+    {
+      "name": "BadgeFlamingo/tarkov-fps-fix",
+      "stars": 118,
+      "full_text": "Free, open-source FPS booster and stutter fix for Escape from Tarkov on Windows: per-map graphics presets for Streets of Tarkov and Lighthouse, PostFX tuning, RAM and CPU options, built-in benchmark. One-click restore.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/BadgeFlamingo/tarkov-fps-fix"
+    },
+    {
+      "name": "Manevoappraise/TanStack-AI-SDK",
+      "stars": 116,
+      "full_text": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Manevoappraise/TanStack-AI-SDK"
+    },
+    {
+      "name": "raingracklegive/AI-Engineering-Workshop",
+      "stars": 116,
+      "full_text": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/raingracklegive/AI-Engineering-Workshop"
+    },
+    {
+      "name": "MayorBurst81/TanStack-AI-Toolkit",
+      "stars": 116,
+      "full_text": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit"
+    },
+    {
+      "name": "ankitkumargfx-prog/deep-live-cam-cuda-fatarin",
+      "stars": 109,
+      "full_text": "Assign source faces to live subjects and render swaps with Deep Live Cam Cuda Fatarin.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ankitkumargfx-prog/deep-live-cam-cuda-fatarin"
+    }
+  ]
+}
