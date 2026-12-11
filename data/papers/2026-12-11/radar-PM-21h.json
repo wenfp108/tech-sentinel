@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-11T21:17:43.591Z",
+    "total_captured": 25,
+    "TRENDING_DIRECTIONS": [
+      "Graph (Heat:241)",
+      "Quantum (Heat:173)",
+      "Cluster analysis (Heat:115)",
+      "Spectral clustering (Heat:115)",
+      "Quantum field theory (Heat:112)"
+    ],
+    "strategy_summary": {
+      "AI_CORE": 8,
+      "PARADIGM_SHIFT": 6,
+      "NEXT_COMPUTING": 10,
+      "SPACE_DEFENSE": 1,
+      "BIO_REVOLUTION": 8,
+      "ADVANCED_MATERIALS": 1
+    }
+  },
+  "items": [
+    {
+      "title": "A Survey on Personalized Large Language Models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 173,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3872265?download=true",
+      "reason": "Velocity: 173 citations",
+      "publication_date": "2026-12-09"
+    },
+    {
+      "title": "A Comprehensive Survey on Spectral Clustering with Graph Structure Learning",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 114,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3830078?download=true",
+      "reason": "Velocity: 114 citations",
+      "publication_date": "2026-12-04"
+    },
+    {
+      "title": "GraphInstruct: empowering large language models with graph understanding and reasoning capability",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Frontiers of Computer Science",
+      "metrics": {
+        "citations": 99,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2403.04483",
+      "reason": "Velocity: 99 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Methods",
+      "metrics": {
+        "citations": 98,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2509.23426",
+      "reason": "Velocity: 98 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Quantizing local holomorphic field theories on twistor space",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "SciPost Physics",
+      "metrics": {
+        "citations": 88,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.21468/scipostphys.21.6.148",
+      "reason": "Velocity: 88 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "JWST’s GLIMPSE: an overview of the deepest probe of early galaxy formation and cosmic reionization",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "The Open Journal of Astrophysics",
+      "metrics": {
+        "citations": 58,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "SPACE_DEFENSE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.33232/001c.175700",
+      "reason": "Velocity: 58 citations",
+      "publication_date": "2026-12-08"
+    },
+    {
+      "title": "Stochastic Runge-Kutta Methods: Provable Acceleration of Diffusion Models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Journal of the American Statistical Association",
+      "metrics": {
+        "citations": 49,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2410.04760",
+      "reason": "Velocity: 49 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Proceedings of the ACM on Management of Data",
+      "metrics": {
+        "citations": 40,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3856326",
+      "reason": "Velocity: 40 citations",
+      "publication_date": "2026-12-10"
+    },
+    {
+      "title": "Domestic Climate Policy and Cross-Border Lending",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Management Science",
+      "metrics": {
+        "citations": 35,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.2139/ssrn.4075737",
+      "reason": "Velocity: 35 citations",
+      "publication_date": "2026-12-08"
+    },
+    {
+      "title": "Optimal Quantum Purity Amplification: A Top-Down Approach to Error Suppression via Symmetry and Reversibility",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "PRX Quantum",
+      "metrics": {
+        "citations": 30,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1103/xk9x-3741",
+      "reason": "Velocity: 30 citations",
+      "publication_date": "2026-12-09"
+    },
+    {
+      "title": "Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Frontiers of Computer Science",
+      "metrics": {
+        "citations": 28,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://link.springer.com/content/pdf/10.1007/s11704-026-51590-2.pdf",
+      "reason": "Velocity: 28 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Observation of quantum entanglement between free electrons and photons",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Physics",
+      "metrics": {
+        "citations": 27,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://www.nature.com/articles/s41567-026-03508-9.pdf",
+      "reason": "Velocity: 27 citations",
+      "publication_date": "2026-12-09"
+    },
+    {
+      "title": "Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Chemical Biology",
+      "metrics": {
+        "citations": 27,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.biorxiv.org/content/biorxiv/early/2025/03/19/2025.03.19.644003.full.pdf",
+      "reason": "Velocity: 27 citations",
+      "publication_date": "2026-12-04"
+    },
+    {
+      "title": "Experimental demonstration of electron–photon entanglement",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Physics",
+      "metrics": {
+        "citations": 26,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://www.nature.com/articles/s41567-026-03506-x.pdf",
+      "reason": "Velocity: 26 citations",
+      "publication_date": "2026-12-09"
+    },
+    {
+      "title": "Dual flat-band surface states in thick rhombohedral graphene",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Physics",
+      "metrics": {
+        "citations": 25,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "ADVANCED_MATERIALS",
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2511.17423",
+      "reason": "Velocity: 25 citations",
+      "publication_date": "2026-12-08"
+    },
+    {
+      "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Methods",
+      "metrics": {
+        "citations": 25,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41592-026-03313-5.pdf",
+      "reason": "Velocity: 25 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Strong-to-Weak Spontaneous Symmetry Breaking",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Annual Review of Condensed Matter Physics",
+      "metrics": {
+        "citations": 22,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2606.02555",
+      "reason": "Velocity: 22 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Autism genes converge on excitatory neurogenesis, implicating RNA-binding proteins and microtubule biology",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Translational Psychiatry",
+      "metrics": {
+        "citations": 21,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41398-026-04313-x_reference.pdf",
+      "reason": "Velocity: 21 citations",
+      "publication_date": "2026-12-07"
+    },
+    {
+      "title": "Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Science Advances",
+      "metrics": {
+        "citations": 21,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.science.org/doi/pdf/10.1126/sciadv.ady5506?download=true",
+      "reason": "Velocity: 21 citations",
+      "publication_date": "2026-12-04"
+    },
+    {
+      "title": "Superconductivity and non-Fermi liquid metals in a charge-1/3 anyon fluid",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical review. B./Physical review. B",
+      "metrics": {
+        "citations": 21,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2606.20403",
+      "reason": "Velocity: 21 citations",
+      "publication_date": "2026-12-04"
+    }
+  ]
+}
