@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-12T17:03:37.591Z",
+    "session": "PM",
+    "trend_summary": {
+      "VIRAL_GIANT": 9,
+      "TECH_ACCELERATOR": 5,
+      "CODE_LEVERAGE": 5,
+      "TALENT_GROWTH": 1,
+      "KNOWLEDGE_BASE": 1,
+      "VIRAL_UNCATEGORIZED": 23,
+      "CORE_PRAGMATISM": 1
+    }
+  },
+  "items": [
+    {
+      "name": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "stars": 961,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 609,
+      "full_text": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "51bodila/awesome-chatgpt-trading",
+      "stars": 471,
+      "full_text": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "tags": [
+        "CODE_LEVERAGE",
+        "TALENT_GROWTH",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    },
+    {
+      "name": "CustodianSpire/Lossless-Scaling-2026",
+      "stars": 466,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/CustodianSpire/Lossless-Scaling-2026"
+    },
+    {
+      "name": "matedor159/almacen-mvp",
+      "stars": 341,
+      "full_text": "Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/matedor159/almacen-mvp"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 306,
+      "full_text": "Explore 630 animation styles, find a look and adapt the working C++ to a new scene.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "lmdk321321/AI-API-Gateway-Rankings",
+      "stars": 246,
+      "full_text": "Compare AI API gateways worldwide by pricing and overall value.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings"
+    },
+    {
+      "name": "MANMAY01-bug/local-llm-chat-ui",
+      "stars": 223,
+      "full_text": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui"
+    },
+    {
+      "name": "Villageuepincers/GTA6-Vice-City-Port-Research",
+      "stars": 216,
+      "full_text": "GTA6 Vice City Port Research explores the graphics, performance, input, and runtime considerations involved in bringing GTA VI to Windows desktops.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Villageuepincers/GTA6-Vice-City-Port-Research"
+    },
+    {
+      "name": "UniteArrowChaos/GTA6-Vice-City-PC-Research",
+      "stars": 216,
+      "full_text": "GTA 6 Vice City PC Research explores unofficial Windows porting concepts, including graphics, performance, input and runtime compatibility.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/UniteArrowChaos/GTA6-Vice-City-PC-Research"
+    },
+    {
+      "name": "WraithRegentBeam/GTA6-Vice-City-Windows-Research",
+      "stars": 216,
+      "full_text": "An unofficial Windows-focused research project for exploring GTA VI desktop porting, graphics, performance, input, and compatibility concepts.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/WraithRegentBeam/GTA6-Vice-City-Windows-Research"
+    },
+    {
+      "name": "YottaFlamingo/GTA6-Vice-City-Desktop-Research",
+      "stars": 216,
+      "full_text": "An unofficial Windows-focused research project exploring GTA VI desktop graphics, performance, input, and runtime considerations.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/YottaFlamingo/GTA6-Vice-City-Desktop-Research"
+    },
+    {
+      "name": "maobao-ai/banana3-3d-poster",
+      "stars": 145,
+      "full_text": "Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA decomposition & HyperFrames — auto selling-point copy, real 3D depth, zero AI morphing. (Antigravity Agent Skill)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/maobao-ai/banana3-3d-poster"
+    },
+    {
+      "name": "Infatoshi/cs2.c",
+      "stars": 97,
+      "full_text": "Clean-room C/C++/CUDA Counter-Strike 2 engine and raytraced renderer (945k FPS with OptiX 9)",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Infatoshi/cs2.c"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 94,
+      "full_text": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "chasmlol/reflex2-framewarp-reshade",
+      "stars": 69,
+      "full_text": "ReShade add-on that runs NVIDIA Reflex 2 Frame Warp (the runtime THE FINALS ships) in Cyberpunk 2077. No NVIDIA files included.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/chasmlol/reflex2-framewarp-reshade"
+    },
+    {
+      "name": "SaschaHeyer/model-bunker",
+      "stars": 50,
+      "full_text": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SaschaHeyer/model-bunker"
+    },
+    {
+      "name": "l2922622120-sys/urban-female-character-card-agent",
+      "stars": 49,
+      "full_text": "都市半写实3D漫剧女性角色卡 · Agent通用提示词 v2.0",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/l2922622120-sys/urban-female-character-card-agent"
+    }
+  ]
+}
