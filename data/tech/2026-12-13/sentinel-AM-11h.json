@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-13T11:45:50.655Z",
+    "session": "AM",
+    "trend_summary": {
+      "VIRAL_GIANT": 6,
+      "TECH_ACCELERATOR": 4,
+      "CODE_LEVERAGE": 2,
+      "VIRAL_UNCATEGORIZED": 15,
+      "TALENT_GROWTH": 4,
+      "CORE_PRAGMATISM": 1,
+      "KNOWLEDGE_BASE": 3
+    }
+  },
+  "items": [
+    {
+      "name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "stars": 1355,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 1170,
+      "full_text": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "stars": 516,
+      "full_text": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/hejingzhouai/geminidock"
+    },
+    {
+      "name": "huami1314/Facet",
+      "stars": 361,
+      "full_text": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "name": "Villageuepincers/GTA6-Vice-City-Port-Research",
+      "stars": 216,
+      "full_text": "GTA6 Vice City Port Research explores the graphics, performance, input, and runtime considerations involved in bringing GTA VI to Windows desktops.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Villageuepincers/GTA6-Vice-City-Port-Research"
+    },
+    {
+      "name": "UniteArrowChaos/GTA6-Vice-City-PC-Research",
+      "stars": 216,
+      "full_text": "GTA 6 Vice City PC Research explores unofficial Windows porting concepts, including graphics, performance, input and runtime compatibility.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/UniteArrowChaos/GTA6-Vice-City-PC-Research"
+    },
+    {
+      "name": "WraithRegentBeam/GTA6-Vice-City-Windows-Research",
+      "stars": 216,
+      "full_text": "An unofficial Windows-focused research project for exploring GTA VI desktop porting, graphics, performance, input, and compatibility concepts.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/WraithRegentBeam/GTA6-Vice-City-Windows-Research"
+    },
+    {
+      "name": "YottaFlamingo/GTA6-Vice-City-Desktop-Research",
+      "stars": 216,
+      "full_text": "An unofficial Windows-focused research project exploring GTA VI desktop graphics, performance, input, and runtime considerations.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/YottaFlamingo/GTA6-Vice-City-Desktop-Research"
+    },
+    {
+      "name": "xsser/agx",
+      "stars": 147,
+      "full_text": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/xsser/agx"
+    },
+    {
+      "name": "nyosegawa/irodori-cpu",
+      "stars": 79,
+      "full_text": "CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/nyosegawa/irodori-cpu"
+    },
+    {
+      "name": "SamG-Coder/BlenderCLI",
+      "stars": 46,
+      "full_text": "Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SamG-Coder/BlenderCLI"
+    },
+    {
+      "name": "deepfates/inky",
+      "stars": 43,
+      "full_text": "Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for Thinking Machines' Inkling-2-Mini-Base.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/deepfates/inky"
+    },
+    {
+      "name": "AlexHash847/bug-bounty-platform",
+      "stars": 41,
+      "full_text": "AI bug bounty automation: 9 agents, scope controller, model per agent. Recon, vulnerability research, security automation, local-first, self-hosted. Windows exe + Linux binary. HackerOne/Bugcrowd, OpenAI-compatible.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/AlexHash847/bug-bounty-platform"
+    }
+  ]
+}
