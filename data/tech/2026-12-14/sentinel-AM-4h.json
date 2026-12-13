@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-14T04:46:14.497Z",
+    "session": "AM",
+    "trend_summary": {
+      "TECH_ACCELERATOR": 4,
+      "CODE_LEVERAGE": 7,
+      "VIRAL_GIANT": 9,
+      "TALENT_GROWTH": 1,
+      "KNOWLEDGE_BASE": 4,
+      "VIRAL_UNCATEGORIZED": 26,
+      "CORE_PRAGMATISM": 3
+    }
+  },
+  "items": [
+    {
+      "name": "anomalyco/blood",
+      "stars": 1501,
+      "full_text": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "stars": 677,
+      "full_text": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/hejingzhouai/geminidock"
+    },
+    {
+      "name": "huami1314/Facet",
+      "stars": 662,
+      "full_text": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "stars": 462,
+      "full_text": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/lovisdotio/cloud-lab"
+    },
+    {
+      "name": "zhenbai123/GPT-code-video-skills",
+      "stars": 424,
+      "full_text": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "tags": [
+        "TALENT_GROWTH",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    },
+    {
+      "name": "Dgkncn/antigravity-breakarmor",
+      "stars": 366,
+      "full_text": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Dgkncn/antigravity-breakarmor"
+    },
+    {
+      "name": "Exploit-Garbage/Plumb",
+      "stars": 345,
+      "full_text": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Exploit-Garbage/Plumb"
+    },
+    {
+      "name": "xsser/agx",
+      "stars": 296,
+      "full_text": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/xsser/agx"
+    },
+    {
+      "name": "FONSmartChain/fsc-signet",
+      "stars": 269,
+      "full_text": "Lightweight Ethereum Key Manager & RPC Client in Elixir",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/FONSmartChain/fsc-signet"
+    },
+    {
+      "name": "Villageuepincers/GTA6-Vice-City-Port-Research",
+      "stars": 216,
+      "full_text": "GTA6 Vice City Port Research explores the graphics, performance, input, and runtime considerations involved in bringing GTA VI to Windows desktops.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Villageuepincers/GTA6-Vice-City-Port-Research"
+    },
+    {
+      "name": "UniteArrowChaos/GTA6-Vice-City-PC-Research",
+      "stars": 216,
+      "full_text": "GTA 6 Vice City PC Research explores unofficial Windows porting concepts, including graphics, performance, input and runtime compatibility.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/UniteArrowChaos/GTA6-Vice-City-PC-Research"
+    },
+    {
+      "name": "WraithRegentBeam/GTA6-Vice-City-Windows-Research",
+      "stars": 216,
+      "full_text": "An unofficial Windows-focused research project for exploring GTA VI desktop porting, graphics, performance, input, and compatibility concepts.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/WraithRegentBeam/GTA6-Vice-City-Windows-Research"
+    },
+    {
+      "name": "YottaFlamingo/GTA6-Vice-City-Desktop-Research",
+      "stars": 216,
+      "full_text": "An unofficial Windows-focused research project exploring GTA VI desktop graphics, performance, input, and runtime considerations.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/YottaFlamingo/GTA6-Vice-City-Desktop-Research"
+    },
+    {
+      "name": "maxdeg0/awesome-astra-trading",
+      "stars": 202,
+      "full_text": "Turn GPT-6.3 Astra into a 24/7 autonomous quant trader — 44 strategies, 13 runnable Python backtests, 100 Astra prompts & risk guardrails.",
+      "tags": [
+        "CODE_LEVERAGE",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/maxdeg0/awesome-astra-trading"
+    },
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "stars": 175,
+      "full_text": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "name": "nyosegawa/irodori-cpu",
+      "stars": 146,
+      "full_text": "CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/nyosegawa/irodori-cpu"
+    },
+    {
+      "name": "flowith-ai/awesome-gpt-6.3-astra",
+      "stars": 143,
+      "full_text": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+      "tags": [
+        "CODE_LEVERAGE",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra"
+    },
+    {
+      "name": "MorizBrasco/amer",
+      "stars": 117,
+      "full_text": "Custom D3D12 runtime fork & lightweight Windows launcher by Moriz Brasco. Tuned for 6 GB GPUs, faster on 8 GB+ too.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/MorizBrasco/amer"
+    },
+    {
+      "name": "sahenjp/RustXNG",
+      "stars": 108,
+      "full_text": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/sahenjp/RustXNG"
+    },
+    {
+      "name": "SamG-Coder/BlenderCLI",
+      "stars": 102,
+      "full_text": "Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SamG-Coder/BlenderCLI"
+    },
+    {
+      "name": "heldeneye/storm-passage",
+      "stars": 80,
+      "full_text": "Pilot a small boat through a storm at sea in this 3D browser game built with Three.js and WebGL 2.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/heldeneye/storm-passage"
+    },
+    {
+      "name": "JakeSwiz/ModelGrabber",
+      "stars": 78,
+      "full_text": "Rendering potential future AI regulation USELESS by giving people easier ways to download and hoard models on Hugging Face.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/JakeSwiz/ModelGrabber"
+    },
+    {
+      "name": "teakcode5699/reshade-post-processing",
+      "stars": 70,
+      "full_text": "Windows post-processing injector for games and video software with custom shaders, graphics APIs and add-on support.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/teakcode5699/reshade-post-processing"
+    }
+  ]
+}
