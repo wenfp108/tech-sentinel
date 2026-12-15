@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-15T21:37:26.581Z",
+    "session": "PM",
+    "trend_summary": {
+      "TECH_ACCELERATOR": 11,
+      "CODE_LEVERAGE": 4,
+      "PARADIGM_SHIFT": 6,
+      "VIRAL_GIANT": 5,
+      "KNOWLEDGE_BASE": 4,
+      "CORE_PRAGMATISM": 11,
+      "VIRAL_UNCATEGORIZED": 14,
+      "TALENT_GROWTH": 3
+    }
+  },
+  "items": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 2445,
+      "full_text": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "vanwayplus/open_solved_jepa",
+      "stars": 420,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/vanwayplus/open_solved_jepa"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 418,
+      "full_text": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "RitOnchain/awesome-free-fable",
+      "stars": 369,
+      "full_text": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+      "tags": [
+        "PARADIGM_SHIFT",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/RitOnchain/awesome-free-fable"
+    },
+    {
+      "name": "ds-kimi/keytremor",
+      "stars": 365,
+      "full_text": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ds-kimi/keytremor"
+    },
+    {
+      "name": "IdentityCop/car-negotiation-skill",
+      "stars": 337,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/IdentityCop/car-negotiation-skill"
+    },
+    {
+      "name": "joranemla/hotd0g-files",
+      "stars": 304,
+      "full_text": "A hotd0g file browser for iOS 15-27.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/joranemla/hotd0g-files"
+    },
+    {
+      "name": "ardov/lumos-ar",
+      "stars": 251,
+      "full_text": "Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for smart home systems.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ardov/lumos-ar"
+    },
+    {
+      "name": "budongdaimadejilao/BandPilot",
+      "stars": 242,
+      "full_text": "BandPilot（频段领航）：按运营商选择最优频段，本机实测验证，落地为频段/制式锁定。可能动了一些人的蛋糕，后续或因不可抗力随时下架，且用且珍惜。",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/budongdaimadejilao/BandPilot"
+    },
+    {
+      "name": "soflomart/proof-of-humanity",
+      "stars": 233,
+      "full_text": "Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against AI crawlers, and a sealed archive of the pre-2022 human web.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/soflomart/proof-of-humanity"
+    },
+    {
+      "name": "current/matter",
+      "stars": 214,
+      "full_text": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/current/matter"
+    },
+    {
+      "name": "icodehq/opensky",
+      "stars": 186,
+      "full_text": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/icodehq/opensky"
+    },
+    {
+      "name": "EschatiaLabs/localdive",
+      "stars": 130,
+      "full_text": "The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action, Deixis points and clicks, Moonshine listens, VoxCPM or another local voice talks back, and a language model answers when you want one. Use all four parts or only the clicker.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "PARADIGM_SHIFT",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/EschatiaLabs/localdive"
+    },
+    {
+      "name": "A7s-AI/a7s-builder",
+      "stars": 125,
+      "full_text": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/A7s-AI/a7s-builder"
+    },
+    {
+      "name": "directed-games/charbaby",
+      "stars": 116,
+      "full_text": "Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal. MIT.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/directed-games/charbaby"
+    },
+    {
+      "name": "oil-oil/xhs-check",
+      "stars": 111,
+      "full_text": "小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/oil-oil/xhs-check"
+    },
+    {
+      "name": "openwaka/openwaka",
+      "stars": 80,
+      "full_text": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/openwaka/openwaka"
+    },
+    {
+      "name": "Scrisoph04/dassault-abaqus-cae-2024",
+      "stars": 78,
+      "full_text": "Dassault Abaqus CAE 2024 is a finite element analysis and simulation modeling environment for Windows. Includes nonlinear structural solving, explicit dynamics, and multiphysics co-simulation.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Scrisoph04/dassault-abaqus-cae-2024"
+    },
+    {
+      "name": "starcool40/arturia-rev-plate-140",
+      "stars": 78,
+      "full_text": "Arturia Rev Plate 140 recreates the EMT 140 plate reverb for Windows studios, with modeled plate decay and modulation controls for mixing and mastering work.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/starcool40/arturia-rev-plate-140"
+    },
+    {
+      "name": "mromanov1551/heidisql-portable-12",
+      "stars": 78,
+      "full_text": "HeidiSQL Portable 12 is a standalone database manager that lets you browse and edit MySQL, PostgreSQL, and SQL Server tables from a USB drive.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/mromanov1551/heidisql-portable-12"
+    },
+    {
+      "name": "snowworks35/steinberg-dorico-pro-5",
+      "stars": 78,
+      "full_text": "Steinberg Dorico Pro 5 is the company's professional notation software for Windows composers, with score layout Engrave mode and sample-based playback via NotePerformer support.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/snowworks35/steinberg-dorico-pro-5"
+    },
+    {
+      "name": "Rafaelonline30/ptc-creo-elements-direct-21",
+      "stars": 78,
+      "full_text": "PTC Creo Elements/Direct 21 is a direct modeling CAD suite for Windows. Supports 2D drafting, 3D direct modeling and assembly management.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Rafaelonline30/ptc-creo-elements-direct-21"
+    },
+    {
+      "name": "slowloudsnow20/pixologic-zbrush-2025",
+      "stars": 78,
+      "full_text": "ZBrush 2025 is digital sculpting and painting software used by 3D artists to build detailed models with virtual clay on Windows.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/slowloudsnow20/pixologic-zbrush-2025"
+    },
+    {
+      "name": "Paulghosh5583/impact-soundworks-koto-nation",
+      "stars": 78,
+      "full_text": "Koto Nation; Japanese koto sample library for the Windows desktop; 13-string and 17-string koto articulations, tremolo and glissando techniques, plus bass koto. Film and game composers.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Paulghosh5583/impact-soundworks-koto-nation"
+    },
+    {
+      "name": "reynoldsyaw1991/softube-weiss-eq1",
+      "stars": 78,
+      "full_text": "Softube Weiss Eq1; mastering equalizer plugin for Windows desktop; 7-band parametric EQ, M/S processing, minimum and linear phase modes. Mix and mastering engineers.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/reynoldsyaw1991/softube-weiss-eq1"
+    },
+    {
+      "name": "morales815/madrona-labs-virta",
+      "stars": 78,
+      "full_text": "Madrona Labs Virta is a semi-modular software synthesizer plugin for Windows. Includes FM oscillator section, 2-pole state variable filter and envelope follower modulation.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/morales815/madrona-labs-virta"
+    },
+    {
+      "name": "romerogabriel6/klevgrand-knorr-bass",
+      "stars": 78,
+      "full_text": "Klevgrand Knorr Bass is a bass synthesizer plugin for Windows DAWs. Includes dual-oscillator bass synthesis, an onboard filter section and a built-in modulation matrix.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/romerogabriel6/klevgrand-knorr-bass"
+    },
+    {
+      "name": "Ralphfernandes2546/navicat-for-mongodb-17",
+      "stars": 78,
+      "full_text": "Manages MongoDB databases with query building, data modeling and sync tools in the Windows app Navicat for MongoDB 17.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Ralphfernandes2546/navicat-for-mongodb-17"
+    },
+    {
+      "name": "Sheng-vega7950/native-instruments-polyplex",
+      "stars": 77,
+      "full_text": "Native Instruments Polyplex packs the company's drum synthesis engine into a Windows plugin, built around four-layer sample stacking and per-layer pitch, filter, and modulation controls.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Sheng-vega7950/native-instruments-polyplex"
+    },
+    {
+      "name": "owlsandopen1989/native-instruments-passive-eq",
+      "stars": 77,
+      "full_text": "Native Instruments Passive EQ is a passive equalizer plugin modeled on vintage tube hardware. Covers four-band EQ sections, dual-channel operation and flexible frequency selection on Windows.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/owlsandopen1989/native-instruments-passive-eq"
+    },
+    {
+      "name": "pattersontariq/vilabs-ravenscroft-275",
+      "stars": 77,
+      "full_text": "For music producers and composers, Vilabs Ravenscroft 275 is the Windows piano plugin that recreates a sampled concert grand with modeled resonance and pedal detail.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/pattersontariq/vilabs-ravenscroft-275"
+    },
+    {
+      "name": "owens-denise/audio-imperia-nucleus",
+      "stars": 77,
+      "full_text": "Audio Imperia Nucleus packages the company's orchestral sample library for film and game composers, with a built-in arpeggiator and ensemble patch layering, installed on Windows.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/owens-denise/audio-imperia-nucleus"
+    }
+  ]
+}
