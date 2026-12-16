@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-16T16:18:21.562Z",
+    "session": "PM",
+    "trend_summary": {
+      "TECH_ACCELERATOR": 13,
+      "CODE_LEVERAGE": 4,
+      "PARADIGM_SHIFT": 6,
+      "VIRAL_GIANT": 4,
+      "KNOWLEDGE_BASE": 5,
+      "VIRAL_UNCATEGORIZED": 26,
+      "TALENT_GROWTH": 1,
+      "CAREER_MOVES": 1,
+      "CORE_PRAGMATISM": 2
+    }
+  },
+  "items": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 11188,
+      "full_text": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "IdentityCop/car-negotiation-skill",
+      "stars": 524,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/IdentityCop/car-negotiation-skill"
+    },
+    {
+      "name": "icodehq/icode-dive",
+      "stars": 446,
+      "full_text": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+      "tags": [
+        "CODE_LEVERAGE",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/icodehq/icode-dive"
+    },
+    {
+      "name": "geohot0199/JEPA",
+      "stars": 360,
+      "full_text": "Here is it what you need. ",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/geohot0199/JEPA"
+    },
+    {
+      "name": "EschatiaLabs/localdive",
+      "stars": 231,
+      "full_text": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "PARADIGM_SHIFT",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/EschatiaLabs/localdive"
+    },
+    {
+      "name": "current/matter",
+      "stars": 216,
+      "full_text": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/current/matter"
+    },
+    {
+      "name": "CircleWarden/jenny-mod-redesigned",
+      "stars": 200,
+      "full_text": "A redesigned Jenny Mod hub for Minecraft Forge. New UI, improved AI, and working files for 1.18 - 1.21.11.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/CircleWarden/jenny-mod-redesigned"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 162,
+      "full_text": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "CharlieDreemur/Anyone3D",
+      "stars": 157,
+      "full_text": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/CharlieDreemur/Anyone3D"
+    },
+    {
+      "name": "0xSero/obliterate-model",
+      "stars": 146,
+      "full_text": "Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, speculative decoding) with Grid-Aware quantization and watchdog HuggingFace publishing.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/0xSero/obliterate-model"
+    },
+    {
+      "name": "TianyuCodings/NanoSkydive",
+      "stars": 105,
+      "full_text": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/TianyuCodings/NanoSkydive"
+    },
+    {
+      "name": "Valen-Team/open-skydive",
+      "stars": 100,
+      "full_text": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Valen-Team/open-skydive"
+    },
+    {
+      "name": "zicojiao/opendive",
+      "stars": 94,
+      "full_text": "Building an open-source alternative to OpenAI Skydive for macOS.",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zicojiao/opendive"
+    },
+    {
+      "name": "AustinAWay/Darian-Voice",
+      "stars": 75,
+      "full_text": "Darian is a family of ultra-lightweight, offline text-to-speech models built for edge devices. Just 93K parameters, 410× real-time speech generation on a single AMD EPYC CPU thread, and 2 MB of memory. No GPU required.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/AustinAWay/Darian-Voice"
+    },
+    {
+      "name": "1314521gjy/engine-tuning-kit",
+      "stars": 74,
+      "full_text": "???? GPU ???????????:???????????4-bit KV ?????????????????",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/1314521gjy/engine-tuning-kit"
+    },
+    {
+      "name": "pradeepxkapoor/above-the-forgotten-kingdom",
+      "stars": 54,
+      "full_text": "Above the Forgotten Kingdom — a dragon flight game for Windows 11. Download the portable game from Releases and run Play.cmd.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/pradeepxkapoor/above-the-forgotten-kingdom"
+    },
+    {
+      "name": "0xm3trix/elden-native",
+      "stars": 54,
+      "full_text": "Elden Native is an unofficial Android port of Elden Ring Tarnished Edition for Nintendo Switch 2, built on Banana Native. Features on-device game preparation, shader precompilation, bundled Turnip drivers, and Vulkan rendering optimizations. Requires your own game files.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/0xm3trix/elden-native"
+    },
+    {
+      "name": "mazingyu/shiwan-ge-weishenme-1980s",
+      "stars": 49,
+      "full_text": "《十万个为什么》1980 年代版（全 14 册）电子化项目：扫描 OCR、按篇重排、逐字拼音、插图与网页阅读器",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/mazingyu/shiwan-ge-weishenme-1980s"
+    },
+    {
+      "name": "zqkra/cloudglide",
+      "stars": 44,
+      "full_text": "Native macOS voice-first, model-agnostic desktop assistant in Swift 6 + Metal",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zqkra/cloudglide"
+    },
+    {
+      "name": "builtin-pb/Lachesis",
+      "stars": 42,
+      "full_text": "A formal model of NVIDIA's PTX in Lean 4",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/builtin-pb/Lachesis"
+    }
+  ]
+}
