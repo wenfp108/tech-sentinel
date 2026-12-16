@@ -1,0 +1,330 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-17T04:41:52.084Z",
+    "total_captured": 25,
+    "TRENDING_DIRECTIONS": [
+      "Quantum (Heat:153)",
+      "Semantics (computer science) (Heat:135)",
+      "Blueprint (Heat:124)",
+      "Leverage (statistics) (Heat:123)",
+      "Pipeline (software) (Heat:98)"
+    ],
+    "strategy_summary": {
+      "AI_CORE": 14,
+      "PARADIGM_SHIFT": 3,
+      "BIO_REVOLUTION": 8,
+      "NEXT_COMPUTING": 8,
+      "ADVANCED_MATERIALS": 1
+    }
+  },
+  "items": [
+    {
+      "title": "A Survey on Personalized Large Language Models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 175,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3872265?download=true",
+      "reason": "Velocity: 175 citations",
+      "publication_date": "2026-12-09"
+    },
+    {
+      "title": "Reasoning Language Models: A Blueprint",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "metrics": {
+        "citations": 123,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2501.11223",
+      "reason": "Velocity: 123 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "In-the-Loop Hyper-Parameter Optimization for LLM-Based Automated Design of Heuristics",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Evolutionary Learning and Optimization",
+      "metrics": {
+        "citations": 73,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://doi.org/10.1145/3731567",
+      "reason": "Velocity: 73 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "IEEE Transactions on Image Processing",
+      "metrics": {
+        "citations": 55,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2512.08730",
+      "reason": "Velocity: 55 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Proceedings of the ACM on Management of Data",
+      "metrics": {
+        "citations": 41,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3856326?download=true",
+      "reason": "Velocity: 41 citations",
+      "publication_date": "2026-12-10"
+    },
+    {
+      "title": "ProAgent: Harnessing On-Demand Sensory Contexts for Proactive Agent Systems in the Wild",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies",
+      "metrics": {
+        "citations": 36,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3857994?download=true",
+      "reason": "Velocity: 36 citations",
+      "publication_date": "2026-12-11"
+    },
+    {
+      "title": "Mixture of experts enables efficient, effective and interpretable protein representation",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Methods",
+      "metrics": {
+        "citations": 35,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41592-026-03410-5.pdf",
+      "reason": "Velocity: 35 citations",
+      "publication_date": "2026-12-15"
+    },
+    {
+      "title": "Fast quantum algorithm for differential equations",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Research",
+      "metrics": {
+        "citations": 35,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1103/2mlq-dbfg",
+      "reason": "Velocity: 35 citations",
+      "publication_date": "2026-12-11"
+    },
+    {
+      "title": "Complex structure degenerations and collapsing of Calabi-Yau metrics",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Forum of Mathematics Pi",
+      "metrics": {
+        "citations": 34,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9A1D9F6157B19016E4771915B5B84F50/S2050508626100420a.pdf/div-class-title-complex-structure-degenerations-and-collapsing-of-calabi-yau-metrics-div.pdf",
+      "reason": "Velocity: 34 citations",
+      "publication_date": "2026-12-11"
+    },
+    {
+      "title": "Cosmological correlators at finite coupling",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Journal of High Energy Physics",
+      "metrics": {
+        "citations": 34,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION",
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://link.springer.com/content/pdf/10.1007/JHEP12(2026)101.pdf",
+      "reason": "Velocity: 34 citations",
+      "publication_date": "2026-12-11"
+    },
+    {
+      "title": "El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Chemical Science",
+      "metrics": {
+        "citations": 32,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://doi.org/10.1039/d6sc06851k",
+      "reason": "Velocity: 32 citations",
+      "publication_date": "2027-01-01"
+    },
+    {
+      "title": "Observation of quantum entanglement between free electrons and photons",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Physics",
+      "metrics": {
+        "citations": 31,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://www.nature.com/articles/s41567-026-03508-9.pdf",
+      "reason": "Velocity: 31 citations",
+      "publication_date": "2026-12-09"
+    },
+    {
+      "title": "Optimal Quantum Purity Amplification: A Top-Down Approach to Error Suppression via Symmetry and Reversibility",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "PRX Quantum",
+      "metrics": {
+        "citations": 30,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1103/xk9x-3741",
+      "reason": "Velocity: 30 citations",
+      "publication_date": "2026-12-09"
+    },
+    {
+      "title": "RNAGenesis: a generative foundation model for functional RNA therapeutics",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Communications",
+      "metrics": {
+        "citations": 29,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41467-026-80093-8_reference.pdf",
+      "reason": "Velocity: 29 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "Practice Paper: AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Marketing Science",
+      "metrics": {
+        "citations": 28,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://doi.org/10.2139/ssrn.5096969",
+      "reason": "Velocity: 28 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "EAGLE: Elevating geometric reasoning through LLM-empowered visual instruction tuning",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Neural Networks",
+      "metrics": {
+        "citations": 28,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2408.11397",
+      "reason": "Velocity: 28 citations",
+      "publication_date": "2026-12-10"
+    },
+    {
+      "title": "Experimental demonstration of electron–photon entanglement",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Physics",
+      "metrics": {
+        "citations": 28,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://www.nature.com/articles/s41567-026-03506-x.pdf",
+      "reason": "Velocity: 28 citations",
+      "publication_date": "2026-12-09"
+    },
+    {
+      "title": "Wigner crystallization in Bernal bilayer graphene",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical review. B./Physical review. B",
+      "metrics": {
+        "citations": 25,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "ADVANCED_MATERIALS",
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2310.07751",
+      "reason": "Velocity: 25 citations",
+      "publication_date": "2026-12-15"
+    },
+    {
+      "title": "Low-regularity integrators for semilinear equations via decorated trees",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Communications of the American Mathematical Society",
+      "metrics": {
+        "citations": 24,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1090/cams/84",
+      "reason": "Velocity: 24 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "Large Language Model Aided Multi-objective Evolutionary Algorithm: A Low-cost Adaptive Approach",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Evolutionary Learning and Optimization",
+      "metrics": {
+        "citations": 24,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3787965",
+      "reason": "Velocity: 24 citations",
+      "publication_date": "2026-12-14"
+    }
+  ]
+}

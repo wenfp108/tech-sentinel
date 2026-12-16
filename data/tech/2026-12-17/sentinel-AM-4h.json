@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-17T04:41:50.485Z",
+    "session": "AM",
+    "trend_summary": {
+      "TECH_ACCELERATOR": 11,
+      "CODE_LEVERAGE": 7,
+      "PARADIGM_SHIFT": 7,
+      "CORE_PRAGMATISM": 1,
+      "VIRAL_GIANT": 8,
+      "KNOWLEDGE_BASE": 5,
+      "TALENT_GROWTH": 1,
+      "CAREER_MOVES": 1,
+      "VIRAL_UNCATEGORIZED": 22
+    }
+  },
+  "items": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 17443,
+      "full_text": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 956,
+      "full_text": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "IdentityCop/car-negotiation-skill",
+      "stars": 588,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/IdentityCop/car-negotiation-skill"
+    },
+    {
+      "name": "icodehq/icode-dive",
+      "stars": 501,
+      "full_text": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+      "tags": [
+        "CODE_LEVERAGE",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/icodehq/icode-dive"
+    },
+    {
+      "name": "geohot0199/JEPA",
+      "stars": 453,
+      "full_text": "Here is it what you need. ",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/geohot0199/JEPA"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "stars": 436,
+      "full_text": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "naklecha/caramel-2",
+      "stars": 374,
+      "full_text": "Caramel-2, a voice model that runs on your MacBook",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/naklecha/caramel-2"
+    },
+    {
+      "name": "teee000/Roll-JEPA",
+      "stars": 315,
+      "full_text": "Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/teee000/Roll-JEPA"
+    },
+    {
+      "name": "current/matter",
+      "stars": 305,
+      "full_text": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/current/matter"
+    },
+    {
+      "name": "EschatiaLabs/localdive",
+      "stars": 303,
+      "full_text": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "PARADIGM_SHIFT",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/EschatiaLabs/localdive"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-certifications",
+      "stars": 283,
+      "full_text": "The complete free guide to every Claude certification and badge: 5 exams, 10 badges, 30 free courses, 150+ practice questions and an Ask Claude button on everything.",
+      "tags": [
+        "TALENT_GROWTH",
+        "CAREER_MOVES",
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/RitOnchain/awesome-claude-certifications"
+    },
+    {
+      "name": "os6/nocamera",
+      "stars": 242,
+      "full_text": "read the color of anything you hold to your macbook's screen, with the camera off",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/os6/nocamera"
+    },
+    {
+      "name": "CircleWarden/jenny-mod-redesigned",
+      "stars": 217,
+      "full_text": "A redesigned Jenny Mod hub for Minecraft Forge. New UI, improved AI, and working files for 1.18 - 1.21.11.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/CircleWarden/jenny-mod-redesigned"
+    },
+    {
+      "name": "CharlieDreemur/Anyone3D",
+      "stars": 207,
+      "full_text": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/CharlieDreemur/Anyone3D"
+    },
+    {
+      "name": "huizhi-ai/AI-IAM",
+      "stars": 197,
+      "full_text": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/huizhi-ai/AI-IAM"
+    },
+    {
+      "name": "TiElixir/blender-anything",
+      "stars": 185,
+      "full_text": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/TiElixir/blender-anything"
+    },
+    {
+      "name": "0xSero/obliterate-model",
+      "stars": 174,
+      "full_text": "Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, speculative decoding) with Grid-Aware quantization and watchdog HuggingFace publishing.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/0xSero/obliterate-model"
+    },
+    {
+      "name": "Valen-Team/open-skydive",
+      "stars": 166,
+      "full_text": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Valen-Team/open-skydive"
+    },
+    {
+      "name": "zicojiao/opendive",
+      "stars": 141,
+      "full_text": "Building an open-source alternative to OpenAI Skydive for macOS.",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zicojiao/opendive"
+    },
+    {
+      "name": "1314521gjy/engine-tuning-kit",
+      "stars": 114,
+      "full_text": "???? GPU ???????????:???????????4-bit KV ?????????????????",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/1314521gjy/engine-tuning-kit"
+    },
+    {
+      "name": "TianyuCodings/NanoSkydive",
+      "stars": 112,
+      "full_text": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/TianyuCodings/NanoSkydive"
+    },
+    {
+      "name": "DanielOu1208/stardive",
+      "stars": 91,
+      "full_text": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/DanielOu1208/stardive"
+    },
+    {
+      "name": "AustinAWay/Darian-Voice",
+      "stars": 90,
+      "full_text": "Darian is a family of ultra-lightweight, offline text-to-speech models built for edge devices. Just 93K parameters, 410× real-time speech generation on a single AMD EPYC CPU thread, and 2 MB of memory. No GPU required.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/AustinAWay/Darian-Voice"
+    },
+    {
+      "name": "builtin-pb/Lachesis",
+      "stars": 76,
+      "full_text": "A formal model of NVIDIA's PTX in Lean 4",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/builtin-pb/Lachesis"
+    },
+    {
+      "name": "nafisfaysal/OpenSkydive",
+      "stars": 76,
+      "full_text": "An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Apple Intelligence, Qwen, or Ollama, or connect OpenAI, Claude, or Gemini",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/nafisfaysal/OpenSkydive"
+    }
+  ]
+}
