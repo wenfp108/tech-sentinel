@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-17T20:14:36.692Z",
+    "session": "PM",
+    "trend_summary": {
+      "TECH_ACCELERATOR": 7,
+      "CODE_LEVERAGE": 8,
+      "VIRAL_GIANT": 3,
+      "VIRAL_UNCATEGORIZED": 29,
+      "CORE_PRAGMATISM": 1,
+      "TALENT_GROWTH": 3,
+      "KNOWLEDGE_BASE": 2
+    }
+  },
+  "items": [
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 1096,
+      "full_text": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "naklecha/caramel-2",
+      "stars": 560,
+      "full_text": "Caramel-2, a voice model that runs on your MacBook",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/naklecha/caramel-2"
+    },
+    {
+      "name": "TiElixir/blender-anything",
+      "stars": 439,
+      "full_text": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/TiElixir/blender-anything"
+    },
+    {
+      "name": "xzx34/PaperDraw",
+      "stars": 395,
+      "full_text": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/xzx34/PaperDraw"
+    },
+    {
+      "name": "huizhi-ai/AI-IAM",
+      "stars": 393,
+      "full_text": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/huizhi-ai/AI-IAM"
+    },
+    {
+      "name": "Send-from-my-Claude/AI-book",
+      "stars": 311,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Send-from-my-Claude/AI-book"
+    },
+    {
+      "name": "yushu-ing/MacOverseas",
+      "stars": 222,
+      "full_text": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/yushu-ing/MacOverseas"
+    },
+    {
+      "name": "wesbos/freshbos",
+      "stars": 210,
+      "full_text": "Self-hosted invoicing and accounting software for Freshbooks refugees ",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/wesbos/freshbos"
+    },
+    {
+      "name": "voyager-so/physika",
+      "stars": 204,
+      "full_text": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/voyager-so/physika"
+    },
+    {
+      "name": "DanielOu1208/stardive",
+      "stars": 198,
+      "full_text": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/DanielOu1208/stardive"
+    },
+    {
+      "name": "xuliang2024/lowb",
+      "stars": 180,
+      "full_text": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+      "name": "witnesstodark/broken-sky",
+      "stars": 161,
+      "full_text": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+      "tags": [
+        "CORE_PRAGMATISM",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/witnesstodark/broken-sky"
+    },
+    {
+      "name": "web-casa/divemakeup",
+      "stars": 123,
+      "full_text": "Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use Agent Harness (macOS 14+, Windows, Linux)",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "name": "TKasperczyk/jarvis-arc",
+      "stars": 108,
+      "full_text": "ESP32-S3 voice & USB Windows overtake firmware + OpenAI Skydive protocol research and WebRTC tooling",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/TKasperczyk/jarvis-arc"
+    },
+    {
+      "name": "kaicianflone/LoomNano",
+      "stars": 92,
+      "full_text": "Three small transformers trained from scratch for digit tasks and English character prediction. Includes an offline browser demo.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/kaicianflone/LoomNano"
+    },
+    {
+      "name": "alesha-pro/weird-silicon",
+      "stars": 73,
+      "full_text": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/alesha-pro/weird-silicon"
+    },
+    {
+      "name": "knapcio/ds41-fast",
+      "stars": 63,
+      "full_text": "Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/knapcio/ds41-fast"
+    },
+    {
+      "name": "SamG-Coder/iso-rpg-engine",
+      "stars": 60,
+      "full_text": "A small WebGPU engine for realistic isometric scenes, path traced in real time",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SamG-Coder/iso-rpg-engine"
+    }
+  ]
+}
