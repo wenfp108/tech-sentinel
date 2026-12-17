@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-17T12:21:29.109Z",
+    "session": "PM",
+    "trend_summary": {
+      "TECH_ACCELERATOR": 5,
+      "CODE_LEVERAGE": 5,
+      "VIRAL_GIANT": 1,
+      "VIRAL_UNCATEGORIZED": 33,
+      "TALENT_GROWTH": 3,
+      "CORE_PRAGMATISM": 1,
+      "KNOWLEDGE_BASE": 2
+    }
+  },
+  "items": [
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 501,
+      "full_text": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "naklecha/caramel-2",
+      "stars": 481,
+      "full_text": "Caramel-2, a voice model that runs on your MacBook",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/naklecha/caramel-2"
+    },
+    {
+      "name": "TiElixir/blender-anything",
+      "stars": 297,
+      "full_text": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/TiElixir/blender-anything"
+    },
+    {
+      "name": "huizhi-ai/AI-IAM",
+      "stars": 232,
+      "full_text": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/huizhi-ai/AI-IAM"
+    },
+    {
+      "name": "Send-from-my-Claude/AI-book",
+      "stars": 220,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Send-from-my-Claude/AI-book"
+    },
+    {
+      "name": "DanielOu1208/stardive",
+      "stars": 135,
+      "full_text": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/DanielOu1208/stardive"
+    },
+    {
+      "name": "witnesstodark/broken-sky",
+      "stars": 130,
+      "full_text": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+      "tags": [
+        "CORE_PRAGMATISM",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/witnesstodark/broken-sky"
+    },
+    {
+      "name": "TKasperczyk/jarvis-arc",
+      "stars": 88,
+      "full_text": "ESP32-S3 voice & USB Windows overtake firmware + OpenAI Skydive protocol research and WebRTC tooling",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/TKasperczyk/jarvis-arc"
+    },
+    {
+      "name": "kaicianflone/LoomNano",
+      "stars": 77,
+      "full_text": "Three small transformers trained from scratch for digit tasks and English character prediction. Includes an offline browser demo.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/kaicianflone/LoomNano"
+    },
+    {
+      "name": "jordan-gibbs/QuasiRay",
+      "stars": 46,
+      "full_text": "Ray tracing approximation in your browser. QuasiRay is a real-time WebGPU renderer for Three.js that uses Gaussian splatting to cache lighting on mesh surfaces.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/jordan-gibbs/QuasiRay"
+    },
+    {
+      "name": "SamG-Coder/iso-rpg-engine",
+      "stars": 44,
+      "full_text": "A small WebGPU engine for realistic isometric scenes, path traced in real time",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SamG-Coder/iso-rpg-engine"
+    }
+  ]
+}
