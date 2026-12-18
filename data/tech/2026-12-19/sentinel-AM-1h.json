@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-19T01:16:24.679Z",
+    "session": "AM",
+    "trend_summary": {
+      "VIRAL_GIANT": 10,
+      "CODE_LEVERAGE": 5,
+      "TALENT_GROWTH": 4,
+      "PARADIGM_SHIFT": 1,
+      "KNOWLEDGE_BASE": 4,
+      "VIRAL_UNCATEGORIZED": 30,
+      "CAREER_MOVES": 1
+    }
+  },
+  "items": [
+    {
+      "name": "anthropics/rattle",
+      "stars": 1579,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 1443,
+      "full_text": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "stars": 874,
+      "full_text": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "tags": [
+        "CODE_LEVERAGE",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "name": "jd-opensource/AnyDive",
+      "stars": 654,
+      "full_text": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/jd-opensource/AnyDive"
+    },
+    {
+      "name": "web-casa/divemakeup",
+      "stars": 629,
+      "full_text": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "name": "arkanapatrick/AI-Waifu-Generator",
+      "stars": 502,
+      "full_text": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator"
+    },
+    {
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "stars": 500,
+      "full_text": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
+    },
+    {
+      "name": "anbianpatrick/AI-Manga-Girl-Generator",
+      "stars": 495,
+      "full_text": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/anbianpatrick/AI-Manga-Girl-Generator"
+    },
+    {
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "stars": 445,
+      "full_text": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+    },
+    {
+      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "stars": 388,
+      "full_text": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionsdesk.com",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
+    },
+    {
+      "name": "challmy/Sharkode",
+      "stars": 385,
+      "full_text": "用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/challmy/Sharkode"
+    },
+    {
+      "name": "wy51ai/weduboard",
+      "stars": 233,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/wy51ai/weduboard"
+    },
+    {
+      "name": "AmberStylist/rob-run-cheat",
+      "stars": 214,
+      "full_text": "Rob Run Cheat 2026 — Silent Aim, Skin Changer, Triggerbot, Radar, Wallhack. External. Updated build. Working 18 December 2026.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/AmberStylist/rob-run-cheat"
+    },
+    {
+      "name": "ndragun92/gamedev-craft",
+      "stars": 144,
+      "full_text": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+      "tags": [
+        "CODE_LEVERAGE",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ndragun92/gamedev-craft"
+    },
+    {
+      "name": "Jingran96/jr-agent",
+      "stars": 102,
+      "full_text": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Jingran96/jr-agent"
+    },
+    {
+      "name": "ZeeMaicee/project-blueprint",
+      "stars": 92,
+      "full_text": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ZeeMaicee/project-blueprint"
+    }
+  ]
+}
