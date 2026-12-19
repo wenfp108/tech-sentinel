@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-20T00:25:32.346Z",
+    "session": "AM",
+    "trend_summary": {
+      "KNOWLEDGE_BASE": 3,
+      "VIRAL_GIANT": 7,
+      "TECH_ACCELERATOR": 11,
+      "CODE_LEVERAGE": 4,
+      "TALENT_GROWTH": 3,
+      "VIRAL_UNCATEGORIZED": 26
+    }
+  },
+  "items": [
+    {
+      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "stars": 1441,
+      "full_text": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
+    },
+    {
+      "name": "heartchameleonneedle/Lossless-Scaling-2026",
+      "stars": 1007,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/heartchameleonneedle/Lossless-Scaling-2026"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 673,
+      "full_text": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "andrianapoplavskaya923-arch/ai-video-training",
+      "stars": 310,
+      "full_text": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator.   https://huggingface.co/undres-ai-apps",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/andrianapoplavskaya923-arch/ai-video-training"
+    },
+    {
+      "name": "Lossless-ScaIing-New-Update/.github",
+      "stars": 250,
+      "full_text": "Lossless Scaling is a graphics enhancement utility for Windows that helps improve the visual quality and smoothness of PC games.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Lossless-ScaIing-New-Update/.github"
+    },
+    {
+      "name": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
+      "stars": 247,
+      "full_text": "",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS"
+    },
+    {
+      "name": "Minecraft-Jenny-Mods/.github",
+      "stars": 243,
+      "full_text": "Minecraft Jenny Mod is a fan-made modification that expands the Minecraft experience with custom characters, companion interactions, animations, and additional gameplay elements.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Minecraft-Jenny-Mods/.github"
+    },
+    {
+      "name": "Free-Fire-Aimbot-Modmenu/.github",
+      "stars": 237,
+      "full_text": "Free Fire Aim Bot + Radar is a third-party tool concept associated with aim assistance and additional enemy awareness in Garena Free Fire.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Free-Fire-Aimbot-Modmenu/.github"
+    },
+    {
+      "name": "QazSmartVision-AI/FaceSDK-Windows-Linux",
+      "stars": 233,
+      "full_text": "",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux"
+    },
+    {
+      "name": "nekt0/free-trading-apis",
+      "stars": 223,
+      "full_text": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/nekt0/free-trading-apis"
+    },
+    {
+      "name": "V3sr/chonk.cpp",
+      "stars": 202,
+      "full_text": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+      "name": "0xCodez/astra-3d-studio",
+      "stars": 134,
+      "full_text": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/0xCodez/astra-3d-studio"
+    },
+    {
+      "name": "Sidhumax/dark-souls-nsfw-mod",
+      "stars": 133,
+      "full_text": "Toggle adult NPC and player outfits to optional bare-skin models in Dark Souls.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Sidhumax/dark-souls-nsfw-mod"
+    },
+    {
+      "name": "ismaco324/elden-ring-nsfw-mod",
+      "stars": 133,
+      "full_text": "Enable optional nude models for adult NPCs and your Elden Ring character",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ismaco324/elden-ring-nsfw-mod"
+    },
+    {
+      "name": "luluyss1/starfield-nsfw-mod",
+      "stars": 133,
+      "full_text": "Starfield Nsfw Mod swaps adult body models for selected NPCs with a toggle",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/luluyss1/starfield-nsfw-mod"
+    },
+    {
+      "name": "izzymeker23/batman-arkham-knight-nsfw-mod",
+      "stars": 133,
+      "full_text": "Swap adult NPC models and choose costumes to control Arkham Knight appearances.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/izzymeker23/batman-arkham-knight-nsfw-mod"
+    },
+    {
+      "name": "msnanjalah-code/fc-27-mod-manager",
+      "stars": 133,
+      "full_text": "Drag .fifamod and .fbmod packages into FC 27 Mod Manager; spot conflicts.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/msnanjalah-code/fc-27-mod-manager"
+    },
+    {
+      "name": "shubhamchandel0987/dragon-s-dogma-2-nsfw-mod",
+      "stars": 133,
+      "full_text": "Toggle Dragon's Dogma 2 NPC states by ID, party, or gender; restore original outfits.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/shubhamchandel0987/dragon-s-dogma-2-nsfw-mod"
+    },
+    {
+      "name": "trygghelseklinikk/xcom-2-nsfw-mod",
+      "stars": 133,
+      "full_text": "Swap adult XCOM 2 models, toggling optional nudity per soldier or civilian.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/trygghelseklinikk/xcom-2-nsfw-mod"
+    },
+    {
+      "name": "Shan413/the-last-of-us-part-ii-remastered-nsfw-mod",
+      "stars": 133,
+      "full_text": "Toggle adult nudity—characters swap outfits for nude models during play.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Shan413/the-last-of-us-part-ii-remastered-nsfw-mod"
+    },
+    {
+      "name": "KAUSHTUBH10/grand-theft-auto-vi-nsfw-mod",
+      "stars": 133,
+      "full_text": "Toggle adult content in GTA VI — swapped models show in normal play.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/KAUSHTUBH10/grand-theft-auto-vi-nsfw-mod"
+    }
+  ]
+}
