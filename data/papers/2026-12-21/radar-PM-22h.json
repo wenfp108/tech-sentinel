@@ -1,0 +1,330 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-21T22:00:17.536Z",
+    "total_captured": 33,
+    "TRENDING_DIRECTIONS": [
+      "Software (Heat:900)",
+      "Software development (Heat:863)",
+      "Categorization (Heat:596)",
+      "Open research (Heat:596)",
+      "Software agent (Heat:382)"
+    ],
+    "strategy_summary": {
+      "AI_CORE": 19,
+      "PARADIGM_SHIFT": 8,
+      "NEXT_COMPUTING": 8,
+      "BIO_REVOLUTION": 11,
+      "SPACE_DEFENSE": 1
+    }
+  },
+  "items": [
+    {
+      "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Software Engineering and Methodology",
+      "metrics": {
+        "citations": 381,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3796507",
+      "reason": "Velocity: 381 citations",
+      "publication_date": "2026-12-16"
+    },
+    {
+      "title": "A Systematic Literature Review on Large Language Models for Automated Program Repair",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Software Engineering and Methodology",
+      "metrics": {
+        "citations": 213,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://doi.org/10.1145/3799693",
+      "reason": "Velocity: 213 citations",
+      "publication_date": "2026-12-16"
+    },
+    {
+      "title": "Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Science",
+      "metrics": {
+        "citations": 194,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2504.06972",
+      "reason": "Velocity: 194 citations",
+      "publication_date": "2026-12-17"
+    },
+    {
+      "title": "LLM4SR: A Survey on Large Language Models for Scientific Research",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 167,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3873141",
+      "reason": "Velocity: 167 citations",
+      "publication_date": "2026-12-17"
+    },
+    {
+      "title": "Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Software Engineering and Methodology",
+      "metrics": {
+        "citations": 136,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3807666",
+      "reason": "Velocity: 136 citations",
+      "publication_date": "2026-12-16"
+    },
+    {
+      "title": "Reasoning Language Models: A Blueprint",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "metrics": {
+        "citations": 126,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2501.11223",
+      "reason": "Velocity: 126 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "Dark matter at the kinematic edge: Interpreting the 248 keV LZ nuclear-recoil candidate",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review D",
+      "metrics": {
+        "citations": 115,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://arxiv.org/pdf/2609.02608",
+      "reason": "Velocity: 115 citations",
+      "publication_date": "2026-12-17"
+    },
+    {
+      "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Computational Linguistics",
+      "metrics": {
+        "citations": 102,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
+      "reason": "Velocity: 102 citations",
+      "publication_date": "2026-12-18"
+    },
+    {
+      "title": "Scalable MatMul-free language modeling on neuromorphic hardware",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Computational Science",
+      "metrics": {
+        "citations": 102,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2406.02528",
+      "reason": "Velocity: 102 citations",
+      "publication_date": "2026-12-16"
+    },
+    {
+      "title": "Dark Energy Survey year 6 results: Cosmological constraints from cosmic shear",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review D",
+      "metrics": {
+        "citations": 100,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://arxiv.org/pdf/2602.10065",
+      "reason": "Velocity: 100 citations",
+      "publication_date": "2026-12-17"
+    },
+    {
+      "title": "The Impact of LLM-Assistants on Software Developer Productivity: A Systematic Review and Mapping Study",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Software Engineering and Methodology",
+      "metrics": {
+        "citations": 83,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://doi.org/10.1145/3809494",
+      "reason": "Velocity: 83 citations",
+      "publication_date": "2026-12-16"
+    },
+    {
+      "title": "A Survey of the Evolution of Language Model-Based Dialogue Systems: Data, Task and Models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 74,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3874851?download=true",
+      "reason": "Velocity: 74 citations",
+      "publication_date": "2026-12-16"
+    },
+    {
+      "title": "In-the-Loop Hyper-Parameter Optimization for LLM-Based Automated Design of Heuristics",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Evolutionary Learning and Optimization",
+      "metrics": {
+        "citations": 74,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://doi.org/10.1145/3731567",
+      "reason": "Velocity: 74 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "Cumulative agentic skill creation through autonomous development and evolution",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Machine Intelligence",
+      "metrics": {
+        "citations": 65,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://www.nature.com/articles/s42256-026-01350-5.pdf",
+      "reason": "Velocity: 65 citations",
+      "publication_date": "2026-12-16"
+    },
+    {
+      "title": "GASEO: The First Integrated Intent-Driven Dual-Channel Architecture for Generative AI and Search Orchestration with Independent Resource Delivery and Multi-Page Search Navigation",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "PhilPapers (PhilPapers Foundation)",
+      "metrics": {
+        "citations": 61,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://philpapers.org/archive/ZHAGTF-2.PDF",
+      "reason": "Velocity: 61 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "GASEO: The First Intent-Driven Dual-Channel Architecture for Independent Generative and Original Resource Delivery with Related Search Suggestions and Paginated Retrieval",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "PhilPapers (PhilPapers Foundation)",
+      "metrics": {
+        "citations": 60,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://philpapers.org/archive/ZHAGTF-3.PDF",
+      "reason": "Velocity: 60 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "SegEarth-OV3: Exploring SAM 3 for Open-Vocabulary Semantic Segmentation in Remote Sensing Images",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "IEEE Transactions on Image Processing",
+      "metrics": {
+        "citations": 56,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://arxiv.org/pdf/2512.08730",
+      "reason": "Velocity: 56 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "GASEO An Intent-Driven Dual-Channel Architecture for Generative Search Snippets, Highlighted Matches, and Evidence-Aligned Resource Delivery",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ArXiv/Preprint",
+      "metrics": {
+        "citations": 56,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://zenodo.org/records/25192829/files/GASEO%20An%20Intent-Driven%20Dual-Channel%20Architecture%20for%20Generative%20Search%20Snippets,%20Highlighted%20Matches,%20and%20Evidence-Aligned%20Resource%20Delivery.pdf",
+      "reason": "Velocity: 56 citations",
+      "publication_date": "2026-12-14"
+    },
+    {
+      "title": "Novice Developers’ Perspectives on Adopting LLMs for Software Development: A Systematic Literature Review",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Software Engineering and Methodology",
+      "metrics": {
+        "citations": 45,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://doi.org/10.1145/3800580",
+      "reason": "Velocity: 45 citations",
+      "publication_date": "2026-12-16"
+    },
+    {
+      "title": "Locality of Quantum Theory Does Not Require Complex Numbers",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 44,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2504.02808",
+      "reason": "Velocity: 44 citations",
+      "publication_date": "2026-12-18"
+    }
+  ]
+}
