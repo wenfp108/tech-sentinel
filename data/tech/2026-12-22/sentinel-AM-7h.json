@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-22T07:58:16.164Z",
+    "session": "AM",
+    "trend_summary": {
+      "VIRAL_GIANT": 7,
+      "CORE_PRAGMATISM": 2,
+      "CODE_LEVERAGE": 7,
+      "TECH_ACCELERATOR": 6,
+      "VIRAL_UNCATEGORIZED": 28,
+      "TALENT_GROWTH": 3
+    }
+  },
+  "items": [
+    {
+      "name": "LEXUGE/robotic",
+      "stars": 827,
+      "full_text": "Block known Anthropic source networks",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/LEXUGE/robotic"
+    },
+    {
+      "name": "whstudio123/ChipCell",
+      "stars": 512,
+      "full_text": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/whstudio123/ChipCell"
+    },
+    {
+      "name": "cicinauramaya/NemesIIS-Mitigation",
+      "stars": 405,
+      "full_text": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation"
+    },
+    {
+      "name": "qybaihe/skyphone",
+      "stars": 358,
+      "full_text": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/qybaihe/skyphone"
+    },
+    {
+      "name": "math-fournity/jailbreaks",
+      "stars": 316,
+      "full_text": "破甲资源收藏",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/math-fournity/jailbreaks"
+    },
+    {
+      "name": "codejunkie99/zerochrome",
+      "stars": 309,
+      "full_text": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/codejunkie99/zerochrome"
+    },
+    {
+      "name": "GTA-Vl-Port-DownIoad/.github",
+      "stars": 259,
+      "full_text": "Grand Theft Auto VI is an ambitious open-world adventure set in the fictional state of Leonida, featuring Vice City and its surrounding regions.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/GTA-Vl-Port-DownIoad/.github"
+    },
+    {
+      "name": "mihawk-99/PS5_Mariachii",
+      "stars": 232,
+      "full_text": "Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/mihawk-99/PS5_Mariachii"
+    },
+    {
+      "name": "ycwdjb599-hub/ThreadFit",
+      "stars": 231,
+      "full_text": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ycwdjb599-hub/ThreadFit"
+    },
+    {
+      "name": "SaveRift/ViceExchange",
+      "stars": 228,
+      "full_text": "A free, browser-based GTA VI story save editor for PS5 and Xbox X|S. Explore the apps, build your own and try them in the local playground.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SaveRift/ViceExchange"
+    },
+    {
+      "name": "hitxueliang/cancel-without-pain",
+      "stars": 223,
+      "full_text": "Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/hitxueliang/cancel-without-pain"
+    },
+    {
+      "name": "yaojingang/AIChat",
+      "stars": 203,
+      "full_text": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/yaojingang/AIChat"
+    },
+    {
+      "name": "zhu-j-faceonlive/Chotu-TTS",
+      "stars": 186,
+      "full_text": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+    },
+    {
+      "name": "samiahraf/proxy-server",
+      "stars": 157,
+      "full_text": "Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxies with real HTTP checks, serves live results through a REST API and dashboard. Live demo: https://samiahrafnirob.com/proxy-server/",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/samiahraf/proxy-server"
+    },
+    {
+      "name": "Hajimi0721owo/HachiMic",
+      "stars": 155,
+      "full_text": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Hajimi0721owo/HachiMic"
+    },
+    {
+      "name": "zhu-j-faceonlive/diffusers.js",
+      "stars": 137,
+      "full_text": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zhu-j-faceonlive/diffusers.js"
+    },
+    {
+      "name": "ktiays/UiUi",
+      "stars": 136,
+      "full_text": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ktiays/UiUi"
+    },
+    {
+      "name": "deegolol/echo",
+      "stars": 125,
+      "full_text": "Talk to your Windows PC and it does the work. Voice agent with its own local vision model, Echo Vision 1.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/deegolol/echo"
+    },
+    {
+      "name": "RNA4219/NemoSand",
+      "stars": 101,
+      "full_text": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/RNA4219/NemoSand"
+    },
+    {
+      "name": "bizbox-asia/box-adb",
+      "stars": 93,
+      "full_text": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/bizbox-asia/box-adb"
+    }
+  ]
+}
