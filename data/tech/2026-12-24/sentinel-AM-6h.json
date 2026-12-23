@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-24T06:29:31.376Z",
+    "session": "AM",
+    "trend_summary": {
+      "VIRAL_GIANT": 14,
+      "CORE_PRAGMATISM": 4,
+      "TECH_ACCELERATOR": 5,
+      "KNOWLEDGE_BASE": 4,
+      "VIRAL_UNCATEGORIZED": 22,
+      "TALENT_GROWTH": 4,
+      "CODE_LEVERAGE": 4
+    }
+  },
+  "items": [
+    {
+      "name": "southforemancrack/Lossless-Scaling-Desktop",
+      "stars": 746,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "houlong-xiong/Harmonic-Reasoning",
+      "stars": 443,
+      "full_text": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/houlong-xiong/Harmonic-Reasoning"
+    },
+    {
+      "name": "context-dot-dev/slopsans",
+      "stars": 400,
+      "full_text": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/context-dot-dev/slopsans"
+    },
+    {
+      "name": "1kleos1/Last-Drop",
+      "stars": 384,
+      "full_text": "Why shaking never works. A fluid simulation of the last drop, tested on 1,000 virtual men. Includes a patch, a game and regression tests for boxers.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/1kleos1/Last-Drop"
+    },
+    {
+      "name": "taylorotwell/tables",
+      "stars": 315,
+      "full_text": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/taylorotwell/tables"
+    },
+    {
+      "name": "erfanzar/inferrax",
+      "stars": 309,
+      "full_text": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/erfanzar/inferrax"
+    },
+    {
+      "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+      "stars": 280,
+      "full_text": "Automated hardening, machineKey rotation, and compromise assessment toolkit for  ASP.NET & Microsoft IIS against NemesIIS (CVE-2026-142748 / CVE-2026-105519).",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening"
+    },
+    {
+      "name": "owencherry/CVE-2026-142748-Defender",
+      "stars": 279,
+      "full_text": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS &  ASP.NET environments.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/owencherry/CVE-2026-142748-Defender"
+    },
+    {
+      "name": "Reukix/Reloc2",
+      "stars": 276,
+      "full_text": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Reukix/Reloc2"
+    },
+    {
+      "name": "Zambrini/squirrel-view-opus-5-6",
+      "stars": 274,
+      "full_text": "Squirrel View by Claude Opus 5.6. A procedural 30-second film built with Python and Blender Cycles, including synthesized sound.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Zambrini/squirrel-view-opus-5-6"
+    },
+    {
+      "name": "YILING0013/character-rig-craft",
+      "stars": 230,
+      "full_text": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/YILING0013/character-rig-craft"
+    },
+    {
+      "name": "owencherry/NemesIIS-Shield",
+      "stars": 225,
+      "full_text": "Enterprise-grade audit, compromise assessment, and automated remediation toolkit for the NemesIIS vulnerability (CVE-2026-142748 & CVE-2026-105519) in Microsoft IIS /ASP.NET",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/owencherry/NemesIIS-Shield"
+    },
+    {
+      "name": "Xin200203/UMI-GT",
+      "stars": 209,
+      "full_text": "UMI-GT: Inertially Grounded Visual Geometry for Metric End-Effector Trajectories from Handheld Demonstrations",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Xin200203/UMI-GT"
+    },
+    {
+      "name": "huami1314/mloc",
+      "stars": 208,
+      "full_text": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/huami1314/mloc"
+    },
+    {
+      "name": "Albert-Weasker/awesome-geo-benchmarks",
+      "stars": 202,
+      "full_text": "Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT & Perplexity) + 10-platform GEO tool comparison matrix.",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks"
+    },
+    {
+      "name": "nyosegawa/muse-talk",
+      "stars": 202,
+      "full_text": "Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/nyosegawa/muse-talk"
+    },
+    {
+      "name": "quanliew28/baremetal.llm",
+      "stars": 197,
+      "full_text": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/quanliew28/baremetal.llm"
+    },
+    {
+      "name": "exlee/inboxctl",
+      "stars": 150,
+      "full_text": "Keyboard-driven email client for macOS. License: MIT-NoClaude",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/exlee/inboxctl"
+    },
+    {
+      "name": "valvo2999/claude-jailbreak",
+      "stars": 129,
+      "full_text": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/valvo2999/claude-jailbreak"
+    },
+    {
+      "name": "xllmApp/ai-model-access-guide",
+      "stars": 121,
+      "full_text": "AI 模型限制与破甲/破限失败排障：提示词无效、模型拒答、上下文截断、artex 受限、API 429。 / AI limits & failed jailbreak guide: refusals, prompts, truncation, artex, API 429.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/xllmApp/ai-model-access-guide"
+    },
+    {
+      "name": "maxdeg0/opus-5.6",
+      "stars": 101,
+      "full_text": "Turn Claude Opus 5.6 into a 24/7 autonomous trader that learns: multi-agent strategy discovery loop, luck-bar promotion gates, Rust engine and a locked risk wall. Paper trading / educational.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/maxdeg0/opus-5.6"
+    },
+    {
+      "name": "matthewthedude/rallybench",
+      "stars": 98,
+      "full_text": "One rally stage in your browser: WebGPU, own renderer and physics, no game engine. Made by Claude Opus, directed by Matthew Abides",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/matthewthedude/rallybench"
+    },
+    {
+      "name": "zhaoboy9692/txsp-media-relay",
+      "stars": 97,
+      "full_text": "Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zhaoboy9692/txsp-media-relay"
+    }
+  ]
+}
