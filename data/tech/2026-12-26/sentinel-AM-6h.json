@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-26T06:23:26.318Z",
+    "session": "AM",
+    "trend_summary": {
+      "CODE_LEVERAGE": 4,
+      "VIRAL_GIANT": 13,
+      "TECH_ACCELERATOR": 5,
+      "KNOWLEDGE_BASE": 2,
+      "VIRAL_UNCATEGORIZED": 28
+    }
+  },
+  "items": [
+    {
+      "name": "yetone/alma",
+      "stars": 4752,
+      "full_text": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "stars": 2550,
+      "full_text": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+    },
+    {
+      "name": "fursonek/smooth",
+      "stars": 2454,
+      "full_text": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "adaptyteam/paywall-expert",
+      "stars": 1197,
+      "full_text": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/adaptyteam/paywall-expert"
+    },
+    {
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "stars": 897,
+      "full_text": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
+    },
+    {
+      "name": "graphviceroymodify/Lossless-Scaling-Desktop",
+      "stars": 626,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/graphviceroymodify/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "truezardfadilah/gta6-vodka-port",
+      "stars": 490,
+      "full_text": "Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. Not affiliated with Rockstar Games.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/truezardfadilah/gta6-vodka-port"
+    },
+    {
+      "name": "Abomination81/magic-scraper",
+      "stars": 479,
+      "full_text": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Abomination81/magic-scraper"
+    },
+    {
+      "name": "perfree/deskglaze",
+      "stars": 403,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/perfree/deskglaze"
+    },
+    {
+      "name": "garycaogan/gary-hometown-3d",
+      "stars": 347,
+      "full_text": "江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/garycaogan/gary-hometown-3d"
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "stars": 319,
+      "full_text": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/brocketdesign/cat-cursor"
+    },
+    {
+      "name": "aimrdy/dotta-experiments",
+      "stars": 305,
+      "full_text": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/aimrdy/dotta-experiments"
+    },
+    {
+      "name": "URBoRTEX/fartuk-resto",
+      "stars": 303,
+      "full_text": "Фартук Ресто — Лучшая альтернатива iiko (Айки) и r_keeper для кафе и ресторанов. Как выбрать POS, сравнить стоимость и перенести меню. Касса на Rust, CRM, доставка, QR-меню и рум-сервис для отелей · RU / EN / 中文",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/URBoRTEX/fartuk-resto"
+    },
+    {
+      "name": "Ajian-Motion/ajian-motion",
+      "stars": 297,
+      "full_text": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Ajian-Motion/ajian-motion"
+    },
+    {
+      "name": "startvoyager/project-genesis",
+      "stars": 284,
+      "full_text": "Artificial life, digital evolution, and immersive 3D universes - built around the GPT-ADA creator architecture.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/startvoyager/project-genesis"
+    },
+    {
+      "name": "erkamyaman/blood-native",
+      "stars": 267,
+      "full_text": "Write iOS and Android apps in Blood. Real native views, run with Expo.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/erkamyaman/blood-native"
+    },
+    {
+      "name": "Het-Bhavsar/loop0",
+      "stars": 148,
+      "full_text": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Het-Bhavsar/loop0"
+    },
+    {
+      "name": "mizunoreisuke/AI-Video-Workflow",
+      "stars": 136,
+      "full_text": "A portable prompt-driven video production workflow that generates personalized project packages for AI assistants like ChatGPT and Claude.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/mizunoreisuke/AI-Video-Workflow"
+    },
+    {
+      "name": "traxprahzz/nolly-x-noralin",
+      "stars": 133,
+      "full_text": "Nolly X Noralin shapes guitar tones with modeled amps and custom IRs.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/traxprahzz/nolly-x-noralin"
+    },
+    {
+      "name": "nithishvsbec2023-a11y/3ds-max-mavelin",
+      "stars": 133,
+      "full_text": "Model and animate 3D scenes in 3Ds Max Mavelin with editable modifiers and particle simulation.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/nithishvsbec2023-a11y/3ds-max-mavelin"
+    },
+    {
+      "name": "isleonardo78/fox-it-editor-rajaron",
+      "stars": 133,
+      "full_text": "Fox It Editor Rajaron edits PDF text with reflow and OCRs scans.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/isleonardo78/fox-it-editor-rajaron"
+    }
+  ]
+}
