@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-25T12:17:36.408Z",
+    "total_captured": 23,
+    "TRENDING_DIRECTIONS": [
+      "Dark energy (Heat:297)",
+      "Cosmology (Heat:297)",
+      "Galaxy (Heat:297)",
+      "Galaxy cluster (Heat:297)",
+      "COSMIC cancer database (Heat:297)"
+    ],
+    "strategy_summary": {
+      "PARADIGM_SHIFT": 4,
+      "AI_CORE": 6,
+      "BIO_REVOLUTION": 9,
+      "NEXT_COMPUTING": 7,
+      "SPACE_DEFENSE": 3
+    }
+  },
+  "items": [
+    {
+      "title": "Dark Energy Survey year 6 results: Cosmological constraints from galaxy clustering and weak lensing",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review D",
+      "metrics": {
+        "citations": 263,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://arxiv.org/pdf/2601.14559",
+      "reason": "Velocity: 263 citations",
+      "publication_date": "2026-12-23"
+    },
+    {
+      "title": "Persuasion with Large Language Models: A Survey of Empirical Evidence, Study Methodologies, and Ethical Implications",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 143,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3875643",
+      "reason": "Velocity: 143 citations",
+      "publication_date": "2026-12-22"
+    },
+    {
+      "title": "GWTC-4.0: Tests of General Relativity. II. Parameterized Tests",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "The Astrophysical Journal Letters",
+      "metrics": {
+        "citations": 140,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ae907a/pdf",
+      "reason": "Velocity: 140 citations",
+      "publication_date": "2026-12-18"
+    },
+    {
+      "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Computational Linguistics",
+      "metrics": {
+        "citations": 103,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
+      "reason": "Velocity: 103 citations",
+      "publication_date": "2026-12-18"
+    },
+    {
+      "title": "Switchback Experiments Under Geometric Mixing",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Management Science",
+      "metrics": {
+        "citations": 78,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2209.00197",
+      "reason": "Velocity: 78 citations",
+      "publication_date": "2026-12-21"
+    },
+    {
+      "title": "An Optimal Product-State Approximation for 2-Local Quantum Hamiltonians with Positive Terms",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Quantum",
+      "metrics": {
+        "citations": 51,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://quantum-journal.org/papers/q-2026-12-22-2315/pdf/",
+      "reason": "Velocity: 51 citations",
+      "publication_date": "2026-12-22"
+    },
+    {
+      "title": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Genetics",
+      "metrics": {
+        "citations": 48,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41588-026-02863-w.pdf",
+      "reason": "Velocity: 48 citations",
+      "publication_date": "2026-12-22"
+    },
+    {
+      "title": "Locality of Quantum Theory Does Not Require Complex Numbers",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 44,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2504.02808",
+      "reason": "Velocity: 44 citations",
+      "publication_date": "2026-12-18"
+    },
+    {
+      "title": "Evaluating the performance of quantum processing units with LR-QAOA at large width and depth",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "npj Quantum Information",
+      "metrics": {
+        "citations": 39,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://www.nature.com/articles/s41534-026-01441-6.pdf",
+      "reason": "Velocity: 39 citations",
+      "publication_date": "2026-12-22"
+    },
+    {
+      "title": "Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 38,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION",
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1103/lhpb-v7q7",
+      "reason": "Velocity: 38 citations",
+      "publication_date": "2026-12-18"
+    },
+    {
+      "title": "GaCLLM: Large Language Model with Graph Convolution for Recommendation",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Transactions on Information Systems",
+      "metrics": {
+        "citations": 36,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://doi.org/10.1145/3857345",
+      "reason": "Velocity: 36 citations",
+      "publication_date": "2026-12-22"
+    },
+    {
+      "title": "PrimalScheme: open-source community resources for low-cost viral genome sequencing",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Genome biology",
+      "metrics": {
+        "citations": 36,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://doi.org/10.1186/s13059-026-04372-9",
+      "reason": "Velocity: 36 citations",
+      "publication_date": "2026-12-18"
+    },
+    {
+      "title": "El Agente Gráfico: a semantic execution runtime for scientific agents",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Chemical Science",
+      "metrics": {
+        "citations": 35,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://pubs.rsc.org/sc/article-pdf/doi/10.1039/D6SC06851K/15292326/d6sc06851k.pdf",
+      "reason": "Velocity: 35 citations",
+      "publication_date": "2027-01-01"
+    },
+    {
+      "title": "Magic phase transitions in monitored Gaussian fermions",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Journal of Quantum Science",
+      "metrics": {
+        "citations": 32,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.22323/430320261122135317",
+      "reason": "Velocity: 32 citations",
+      "publication_date": "2026-12-23"
+    },
+    {
+      "title": "GLIMPSE-D: An Exotic Balmer-Jump Object at z = 6.20? Revisiting Photometric Selection and the Cosmic Abundance of Pop III Galaxies",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "The Open Journal of Astrophysics",
+      "metrics": {
+        "citations": 32,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "SPACE_DEFENSE"
+      ],
+      "url": "https://doi.org/10.33232/001c.177177",
+      "reason": "Velocity: 32 citations",
+      "publication_date": "2026-12-23"
+    },
+    {
+      "title": "Prestige over merit: an adapted audit of LLM bias in peer review",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Scientific Reports",
+      "metrics": {
+        "citations": 32,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://www.nature.com/articles/s41598-026-75468-2.pdf",
+      "reason": "Velocity: 32 citations",
+      "publication_date": "2026-12-21"
+    },
+    {
+      "title": "Free independence and unitary design from random matrix product unitaries",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "PRX Quantum",
+      "metrics": {
+        "citations": 31,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION",
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1103/bnh4-vnk8",
+      "reason": "Velocity: 31 citations",
+      "publication_date": "2026-12-22"
+    },
+    {
+      "title": "Half-Level Collapse and Complete Classification of Three-Block Open Realizability at Composite Positive Block Size Four",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "metrics": {
+        "citations": 29,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://zenodo.org/records/25406179/files/Jung_2026_half-level-collapse-complete-classification-three.pdf",
+      "reason": "Velocity: 29 citations",
+      "publication_date": "2026-12-19"
+    },
+    {
+      "title": "Parity Obstruction and Universal Open Realizability for Size-Two Negative Blocks on the Lorentz Cut-Cone Boundary",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "metrics": {
+        "citations": 29,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://zenodo.org/records/25404692/files/Jung_2026_parity-obstruction-and-open-realizability-for-size-two-blocks.pdf",
+      "reason": "Velocity: 29 citations",
+      "publication_date": "2026-12-19"
+    },
+    {
+      "title": "Complete Classification of Block-Symmetric Open Realizability for Three-Block Partitions with Positive Block Size Three",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "metrics": {
+        "citations": 29,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "SPACE_DEFENSE"
+      ],
+      "url": "https://zenodo.org/records/25404669/files/Jung_2026_complete-classification-block-symmetric-three-block-p1-three.pdf",
+      "reason": "Velocity: 29 citations",
+      "publication_date": "2026-12-19"
+    }
+  ]
+}
