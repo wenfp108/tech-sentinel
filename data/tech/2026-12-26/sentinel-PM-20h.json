@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-26T20:17:49.159Z",
+    "session": "PM",
+    "trend_summary": {
+      "VIRAL_GIANT": 7,
+      "CODE_LEVERAGE": 2,
+      "TECH_ACCELERATOR": 6,
+      "CORE_PRAGMATISM": 1,
+      "VIRAL_UNCATEGORIZED": 32,
+      "PARADIGM_SHIFT": 1,
+      "KNOWLEDGE_BASE": 1
+    }
+  },
+  "items": [
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 1514,
+      "full_text": "A code-first film studio written in Blood",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 1150,
+      "full_text": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "stars": 998,
+      "full_text": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
+    },
+    {
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "stars": 626,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "stars": 587,
+      "full_text": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/brocketdesign/cat-cursor"
+    },
+    {
+      "name": "Revealer-team/Terminus",
+      "stars": 528,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Revealer-team/Terminus"
+    },
+    {
+      "name": "truezardfadilah/gta6-vodka-port",
+      "stars": 492,
+      "full_text": "Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. Not affiliated with Rockstar Games.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/truezardfadilah/gta6-vodka-port"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "stars": 317,
+      "full_text": "FTLC is a C and C++ compiler",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 253,
+      "full_text": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "jumatikah99/beeswarm",
+      "stars": 208,
+      "full_text": "Welcome to the newest release of the Bee Swarm Simulator Script - a carefully crafted automation toolkit built for players who want to progress faster, collect more pollen, and dominate boss encounters without burning out.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/jumatikah99/beeswarm"
+    },
+    {
+      "name": "rammcodes/rust-studio",
+      "stars": 193,
+      "full_text": "A Rust-based alternative to Screen Studio for polished and smooth screen recordings",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/rammcodes/rust-studio"
+    },
+    {
+      "name": "Motionsites-AI/cinematic-scroll",
+      "stars": 189,
+      "full_text": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+    },
+    {
+      "name": "davynaut/mcp-compat",
+      "stars": 184,
+      "full_text": "Test MCP bundles on Windows, macOS and Linux. A CLI and GitHub Action for packaging checks, stdio negotiation and tool discovery.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/davynaut/mcp-compat"
+    },
+    {
+      "name": "traxprahzz/nolly-x-noralin",
+      "stars": 133,
+      "full_text": "Nolly X Noralin shapes guitar tones with modeled amps and custom IRs.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/traxprahzz/nolly-x-noralin"
+    },
+    {
+      "name": "nithishvsbec2023-a11y/3ds-max-mavelin",
+      "stars": 133,
+      "full_text": "Model and animate 3D scenes in 3Ds Max Mavelin with editable modifiers and particle simulation.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/nithishvsbec2023-a11y/3ds-max-mavelin"
+    },
+    {
+      "name": "isleonardo78/fox-it-editor-rajaron",
+      "stars": 133,
+      "full_text": "Fox It Editor Rajaron edits PDF text with reflow and OCRs scans.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/isleonardo78/fox-it-editor-rajaron"
+    },
+    {
+      "name": "ahriskhan/photoscape-x-pro-2026",
+      "stars": 133,
+      "full_text": "Cut out subjects with magic eraser in Photoscape X Pro .",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/ahriskhan/photoscape-x-pro-2026"
+    }
+  ]
+}
