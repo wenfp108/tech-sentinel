@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-27T05:17:45.621Z",
+    "session": "AM",
+    "trend_summary": {
+      "VIRAL_GIANT": 11,
+      "CODE_LEVERAGE": 3,
+      "TECH_ACCELERATOR": 6,
+      "CORE_PRAGMATISM": 3,
+      "TALENT_GROWTH": 1,
+      "PARADIGM_SHIFT": 1,
+      "VIRAL_UNCATEGORIZED": 26
+    }
+  },
+  "items": [
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 2660,
+      "full_text": "A code-first film studio written in Blood",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 1913,
+      "full_text": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "stars": 1029,
+      "full_text": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2"
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "stars": 776,
+      "full_text": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/brocketdesign/cat-cursor"
+    },
+    {
+      "name": "Revealer-team/Terminus",
+      "stars": 727,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Revealer-team/Terminus"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "stars": 708,
+      "full_text": "FTLC is a C and C++ compiler",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "stars": 627,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 511,
+      "full_text": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "RysanaOS/FTLC",
+      "stars": 346,
+      "full_text": "A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/RysanaOS/FTLC"
+    },
+    {
+      "name": "ashhart/HKV",
+      "stars": 306,
+      "full_text": "HorizonKV",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/ashhart/HKV"
+    },
+    {
+      "name": "Motionsites-AI/cinematic-scroll",
+      "stars": 272,
+      "full_text": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+    },
+    {
+      "name": "madewithcue/cuedesign",
+      "stars": 256,
+      "full_text": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/madewithcue/cuedesign"
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 240,
+      "full_text": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "tags": [
+        "TALENT_GROWTH",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+    },
+    {
+      "name": "rammcodes/rust-studio",
+      "stars": 231,
+      "full_text": "A Rust-based alternative to Screen Studio for polished and smooth screen recordings",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/rammcodes/rust-studio"
+    },
+    {
+      "name": "meliatikah9/puubg",
+      "stars": 221,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/meliatikah9/puubg"
+    },
+    {
+      "name": "jumatikah99/beeswarm",
+      "stars": 215,
+      "full_text": "Welcome to the newest release of the Bee Swarm Simulator Script - a carefully crafted automation toolkit built for players who want to progress faster, collect more pollen, and dominate boss encounters without burning out.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/jumatikah99/beeswarm"
+    },
+    {
+      "name": "andrewtdiz/anime-pilot",
+      "stars": 201,
+      "full_text": "An anime character built from code in Clay Engine",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/andrewtdiz/anime-pilot"
+    },
+    {
+      "name": "davynaut/mcp-compat",
+      "stars": 185,
+      "full_text": "Test MCP bundles on Windows, macOS and Linux. A CLI and GitHub Action for packaging checks, stdio negotiation and tool discovery.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/davynaut/mcp-compat"
+    },
+    {
+      "name": "gokayfem/conceptual-smooth-rigging",
+      "stars": 175,
+      "full_text": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/gokayfem/conceptual-smooth-rigging"
+    },
+    {
+      "name": "SpaceX-Vision/CatCursor",
+      "stars": 164,
+      "full_text": "猫猫光标 · macOS 菜单栏里的小猫。追着红点跑，点击时挥爪，拖动时推毛线球。",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SpaceX-Vision/CatCursor"
+    },
+    {
+      "name": "LegoFighter/pixelart-studio-engine",
+      "stars": 136,
+      "full_text": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/LegoFighter/pixelart-studio-engine"
+    },
+    {
+      "name": "traxprahzz/nolly-x-noralin",
+      "stars": 133,
+      "full_text": "Nolly X Noralin shapes guitar tones with modeled amps and custom IRs.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/traxprahzz/nolly-x-noralin"
+    },
+    {
+      "name": "nithishvsbec2023-a11y/3ds-max-mavelin",
+      "stars": 133,
+      "full_text": "Model and animate 3D scenes in 3Ds Max Mavelin with editable modifiers and particle simulation.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/nithishvsbec2023-a11y/3ds-max-mavelin"
+    },
+    {
+      "name": "isleonardo78/fox-it-editor-rajaron",
+      "stars": 133,
+      "full_text": "Fox It Editor Rajaron edits PDF text with reflow and OCRs scans.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/isleonardo78/fox-it-editor-rajaron"
+    }
+  ]
+}
