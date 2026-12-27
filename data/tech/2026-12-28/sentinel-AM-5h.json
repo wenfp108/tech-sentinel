@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-28T05:48:27.958Z",
+    "session": "AM",
+    "trend_summary": {
+      "TALENT_GROWTH": 2,
+      "VIRAL_GIANT": 10,
+      "CORE_PRAGMATISM": 3,
+      "TECH_ACCELERATOR": 8,
+      "VIRAL_UNCATEGORIZED": 23,
+      "CODE_LEVERAGE": 3,
+      "KNOWLEDGE_BASE": 3
+    }
+  },
+  "items": [
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 2564,
+      "full_text": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "tags": [
+        "TALENT_GROWTH",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+    },
+    {
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "stars": 1640,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 1233,
+      "full_text": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "ashhart/HKV",
+      "stars": 664,
+      "full_text": "HorizonKV",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/ashhart/HKV"
+    },
+    {
+      "name": "andrewtdiz/anime-pilot",
+      "stars": 584,
+      "full_text": "An anime character built from code in Clay Engine",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/andrewtdiz/anime-pilot"
+    },
+    {
+      "name": "Ping-2o/lara-f2",
+      "stars": 451,
+      "full_text": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Ping-2o/lara-f2"
+    },
+    {
+      "name": "saieno/FF6-HD2D",
+      "stars": 377,
+      "full_text": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/saieno/FF6-HD2D"
+    },
+    {
+      "name": "meliatikah9/puubg",
+      "stars": 358,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/meliatikah9/puubg"
+    },
+    {
+      "name": "RysanaOS/FTLC",
+      "stars": 355,
+      "full_text": "A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/RysanaOS/FTLC"
+    },
+    {
+      "name": "traefik49/rustcht",
+      "stars": 304,
+      "full_text": "Free RUST PC ESP, Aimbot, Radar, NO Recoil & More!",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/traefik49/rustcht"
+    },
+    {
+      "name": "bazelairflow/marvelrivalscheat",
+      "stars": 292,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/bazelairflow/marvelrivalscheat"
+    },
+    {
+      "name": "SSS-Sunshine/QwenDive",
+      "stars": 271,
+      "full_text": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SSS-Sunshine/QwenDive"
+    },
+    {
+      "name": "DoneitP1/DepBisect",
+      "stars": 253,
+      "full_text": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/DoneitP1/DepBisect"
+    },
+    {
+      "name": "deepopen-com/daacoo",
+      "stars": 207,
+      "full_text": "Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets and Edge Functions for AI Toys, Companions, and Devices",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/deepopen-com/daacoo"
+    },
+    {
+      "name": "JacksonDam/32Silicon",
+      "stars": 150,
+      "full_text": "Run 32-bit Intel Mac apps and games on Apple silicon, without Rosetta. Breakthrough performance and rapidly improving compatibility.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/JacksonDam/32Silicon"
+    },
+    {
+      "name": "Mail-0/BloodUI",
+      "stars": 143,
+      "full_text": "GPUI replicated in Bloodlang with full parity",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Mail-0/BloodUI"
+    },
+    {
+      "name": "platoonlordheal/wave-executor",
+      "stars": 132,
+      "full_text": "Wave Executor 2026 — Wave Executor — internal Windows Luau executor for Roblox with 100% sUNC, Luau decompiler, RakNet library, AI script assistant and 1200+ script hub. Page updated 27 December 2026.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/platoonlordheal/wave-executor"
+    },
+    {
+      "name": "MortalDomain/potassium-executor",
+      "stars": 132,
+      "full_text": "Potassium Executor 2026 — Potassium Executor — keyless Windows Luau executor for Roblox with 99% UNC coverage, built-in decompiler, RakNet library and multi-instance attach. Page updated 27 December 2026.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/MortalDomain/potassium-executor"
+    },
+    {
+      "name": "PlotRealmHollow/delta-executor",
+      "stars": 132,
+      "full_text": "Delta Executor 2026 — Delta Executor 2026 — Luau script executor for Android, iOS, Windows and Mac with the Gloop engine, high UNC coverage and a built-in script hub. Part of the executor-pack. Page updated 27 December 2026.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/PlotRealmHollow/delta-executor"
+    },
+    {
+      "name": "bikinmotion/bloodmotion",
+      "stars": 130,
+      "full_text": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/bikinmotion/bloodmotion"
+    },
+    {
+      "name": "paipiange2/ai-minigame-publisher",
+      "stars": 129,
+      "full_text": "One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/paipiange2/ai-minigame-publisher"
+    },
+    {
+      "name": "alesha-pro/Tundra",
+      "stars": 121,
+      "full_text": "Ampere-first LLM inference engine.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/alesha-pro/Tundra"
+    },
+    {
+      "name": "Peakveimagine/stealth-x-auto-farm",
+      "stars": 113,
+      "full_text": "Stealth X Auto Farm 2026 — Rust-based stealth browser automation that runs hands-free auto farm sessions with headless profiles and bot detection evasion. Page updated 27 December 2026.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Peakveimagine/stealth-x-auto-farm"
+    }
+  ]
+}
