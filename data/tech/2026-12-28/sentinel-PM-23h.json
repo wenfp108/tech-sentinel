@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-28T23:23:57.861Z",
+    "session": "PM",
+    "trend_summary": {
+      "TECH_ACCELERATOR": 7,
+      "CODE_LEVERAGE": 2,
+      "VIRAL_GIANT": 6,
+      "TALENT_GROWTH": 1,
+      "KNOWLEDGE_BASE": 2,
+      "VIRAL_UNCATEGORIZED": 36
+    }
+  },
+  "items": [
+    {
+      "name": "EddizEge/nobody",
+      "stars": 483,
+      "full_text": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/EddizEge/nobody"
+    },
+    {
+      "name": "farrashaykar/not-just-x",
+      "stars": 398,
+      "full_text": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/farrashaykar/not-just-x"
+    },
+    {
+      "name": "ashhart/Orbit",
+      "stars": 365,
+      "full_text": "iOS app for controlling your fleet.  ",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/ashhart/Orbit"
+    },
+    {
+      "name": "AlbionDevTeam/albion-security-disclosure",
+      "stars": 338,
+      "full_text": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
+      "tags": [
+        "TALENT_GROWTH",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/AlbionDevTeam/albion-security-disclosure"
+    },
+    {
+      "name": "DoneitP1/DepBisect",
+      "stars": 256,
+      "full_text": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/DoneitP1/DepBisect"
+    },
+    {
+      "name": "SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+      "stars": 254,
+      "full_text": "US H-1B jobs · 113 postings mention sponsorship and 285 list employer history only. December 27, 2026 snapshot.",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027"
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "stars": 232,
+      "full_text": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "GTA-VI-Port-Vodka/.github",
+      "stars": 230,
+      "full_text": "Grand Theft Auto VI Port PC represents the highly anticipated PC adaptation of Rockstar Games next major open-world adventure.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/GTA-VI-Port-Vodka/.github"
+    },
+    {
+      "name": "aigamedev916/anime-body",
+      "stars": 221,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/aigamedev916/anime-body"
+    },
+    {
+      "name": "deepopen-com/daacoo",
+      "stars": 208,
+      "full_text": "Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets and Edge Functions for AI Toys, Companions, and Devices",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/deepopen-com/daacoo"
+    },
+    {
+      "name": "context-dot-dev/tablextract",
+      "stars": 132,
+      "full_text": "Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "KNOWLEDGE_BASE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/context-dot-dev/tablextract"
+    },
+    {
+      "name": "sin1n24/electronic-parts-3d",
+      "stars": 105,
+      "full_text": "電子部品 合計303種の3Dデータ (STEP / STL、うちM5Stack公式データ64種)。Free 3D models of electronic parts, drawn from datasheets. Unofficial. CC BY 4.0 (M5Stack/ is MIT)",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/sin1n24/electronic-parts-3d"
+    },
+    {
+      "name": "diffusionstudio/procedural-webgpu-vegitation",
+      "stars": 102,
+      "full_text": "",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/diffusionstudio/procedural-webgpu-vegitation"
+    },
+    {
+      "name": "zyromay/WinkyUpscaler-2",
+      "stars": 72,
+      "full_text": "Fast, faithful 4x image super-resolution: weights, WinkyNet and benchmarks",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zyromay/WinkyUpscaler-2"
+    }
+  ]
+}
