@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-30T21:32:31.411Z",
+    "session": "PM",
+    "trend_summary": {
+      "CODE_LEVERAGE": 6,
+      "VIRAL_GIANT": 9,
+      "KNOWLEDGE_BASE": 2,
+      "TALENT_GROWTH": 2,
+      "VIRAL_UNCATEGORIZED": 29,
+      "TECH_ACCELERATOR": 4,
+      "CORE_PRAGMATISM": 2
+    }
+  },
+  "items": [
+    {
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2134,
+      "full_text": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "name": "constantterm/gln",
+      "stars": 2054,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "name": "Shadowolattract/Lossless-Scaling-Desktop",
+      "stars": 1154,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Shadowolattract/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "Hyori14/Test",
+      "stars": 727,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Hyori14/Test"
+    },
+    {
+      "name": "stlin256/paper-broadside",
+      "stars": 546,
+      "full_text": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/stlin256/paper-broadside"
+    },
+    {
+      "name": "s-kris/transfuse",
+      "stars": 448,
+      "full_text": "A 1.7 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/s-kris/transfuse"
+    },
+    {
+      "name": "mino-minomushi/NatuPy",
+      "stars": 399,
+      "full_text": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "name": "R44VC0RP/bleed",
+      "stars": 333,
+      "full_text": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/R44VC0RP/bleed"
+    },
+    {
+      "name": "rileycx/better-microcopy",
+      "stars": 326,
+      "full_text": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/rileycx/better-microcopy"
+    },
+    {
+      "name": "elsyegvirre/ClipBrain",
+      "stars": 282,
+      "full_text": "AI-powered clipboard manager that runs 100% locally. Fix grammar, extract data, translate, and format text with one hotkey.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/elsyegvirre/ClipBrain"
+    },
+    {
+      "name": "elsyegvirre/TokenPulse",
+      "stars": 278,
+      "full_text": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/elsyegvirre/TokenPulse"
+    },
+    {
+      "name": "Keven-Crick/hardwire",
+      "stars": 209,
+      "full_text": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Keven-Crick/hardwire"
+    },
+    {
+      "name": "frankchu91/elemental-agent-skills",
+      "stars": 202,
+      "full_text": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.",
+      "tags": [
+        "CODE_LEVERAGE",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/frankchu91/elemental-agent-skills"
+    },
+    {
+      "name": "xikhar/shadeland",
+      "stars": 189,
+      "full_text": "A hand-painted tropical island you can reshape in the browser. Plain WebGL 2, no libraries, no assets.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/xikhar/shadeland"
+    },
+    {
+      "name": "hilligy262/ai-secret-guard",
+      "stars": 153,
+      "full_text": "🔐 Ultra-fast CLI and Git pre-commit scanner that prevents AI API keys, LLM tokens, and high-entropy secrets from leaking into repositories and CI/CD pipelines.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/hilligy262/ai-secret-guard"
+    },
+    {
+      "name": "Jackwebs77/flashloan-arbitrage-bot",
+      "stars": 130,
+      "full_text": "AI-powered MEV arbitrage bot for DEXs (Uniswap, SushiSwap, 1inch). Solidity smart contract, flash-loan arbitrage, mempool scanning.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Jackwebs77/flashloan-arbitrage-bot"
+    },
+    {
+      "name": "kjktokto/GTA6-UltraFix",
+      "stars": 116,
+      "full_text": "GTA6-UltraFix — The definitive bugfix and FPS boost mod for GTA 6, Any GPU Can Play It Now",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM",
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/kjktokto/GTA6-UltraFix"
+    },
+    {
+      "name": "sinaty-ae/Ultimate-Channel-Agent",
+      "stars": 101,
+      "full_text": "A local workspace for YouTube creators. Explore channel analytics, find video ideas, write scripts and render narrated videos on Windows. Includes 13 interface languages and optional AI models.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/sinaty-ae/Ultimate-Channel-Agent"
+    },
+    {
+      "name": "git9976/iBolo64",
+      "stars": 93,
+      "full_text": "Run iOS on Windows without a virtual machine",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/git9976/iBolo64"
+    }
+  ]
+}
