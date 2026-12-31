@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "scanned_at_bj": "2026-12-31T12:45:38.975Z",
+    "session": "PM",
+    "trend_summary": {
+      "CODE_LEVERAGE": 3,
+      "VIRAL_GIANT": 9,
+      "TALENT_GROWTH": 2,
+      "TECH_ACCELERATOR": 6,
+      "VIRAL_UNCATEGORIZED": 31,
+      "KNOWLEDGE_BASE": 1,
+      "CORE_PRAGMATISM": 1
+    }
+  },
+  "items": [
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "stars": 2460,
+      "full_text": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "name": "Spynovastaple/Lossless-Scaling-Desktop",
+      "stars": 1154,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "AffPapa/Kaban",
+      "stars": 839,
+      "full_text": "Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included.",
+      "tags": [
+        "TALENT_GROWTH",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/AffPapa/Kaban"
+    },
+    {
+      "name": "xraymemory/shrooms.md",
+      "stars": 608,
+      "full_text": "LOG IN, TURN ON, FREAK OUT",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/xraymemory/shrooms.md"
+    },
+    {
+      "name": "34306/jinsb",
+      "stars": 477,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/34306/jinsb"
+    },
+    {
+      "name": "luisMDev/game-mechanics-skill",
+      "stars": 446,
+      "full_text": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/luisMDev/game-mechanics-skill"
+    },
+    {
+      "name": "shibten/SOLBE",
+      "stars": 427,
+      "full_text": "Film simulation and single-photo lens bokeh for iPhone",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/shibten/SOLBE"
+    },
+    {
+      "name": "toyxyz/Anime-Character-AI-Guide",
+      "stars": 301,
+      "full_text": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CODE_LEVERAGE",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/toyxyz/Anime-Character-AI-Guide"
+    },
+    {
+      "name": "knottyapartme/gta6-pc-port-launcher",
+      "stars": 271,
+      "full_text": " GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10/11 installer, mod manager & server  browser for GTA VI / GTA 6 PC ports. SHA-256 verified installs, one-click Download Now, profiles, repair & mod load  order. GTA6 PC launcher, GTA 6 installer, GTA VI mod launcher.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/knottyapartme/gta6-pc-port-launcher"
+    },
+    {
+      "name": "Zefan-Cai/LastKV",
+      "stars": 266,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Zefan-Cai/LastKV"
+    },
+    {
+      "name": "alecharmon/smear",
+      "stars": 225,
+      "full_text": "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/alecharmon/smear"
+    },
+    {
+      "name": "gabrielbuzziv/social-farm",
+      "stars": 212,
+      "full_text": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/gabrielbuzziv/social-farm"
+    },
+    {
+      "name": "Jackwebs77/flashloan-arbitrage-bot",
+      "stars": 130,
+      "full_text": "AI-powered MEV arbitrage bot for DEXs (Uniswap, SushiSwap, 1inch). Solidity smart contract, flash-loan arbitrage, mempool scanning.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Jackwebs77/flashloan-arbitrage-bot"
+    },
+    {
+      "name": "mahimairaja/tinyasr.blood",
+      "stars": 124,
+      "full_text": "TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/mahimairaja/tinyasr.blood"
+    },
+    {
+      "name": "sinaty-ae/Ultimate-Channel-Agent",
+      "stars": 97,
+      "full_text": "A local workspace for YouTube creators. Explore channel analytics, find video ideas, write scripts and render narrated videos on Windows. Includes 13 interface languages and optional AI models.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/sinaty-ae/Ultimate-Channel-Agent"
+    },
+    {
+      "name": "SulphurS16/SOTC-Port",
+      "stars": 85,
+      "full_text": "An unofficial native PC port of Shadow of the Colossus (PS4, 2018) for Windows. You need your own copy of the game.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SulphurS16/SOTC-Port"
+    },
+    {
+      "name": "zhast/subscription-calendar",
+      "stars": 73,
+      "full_text": "A SwiftUI calendar for recurring costs with a Foundation scheduling model and a runnable iOS demo.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zhast/subscription-calendar"
+    },
+    {
+      "name": "KarimElHannouti/IZANAGI",
+      "stars": 73,
+      "full_text": "Turn a video of an animal or a person into a rigged, animated character in Maya. Developed by Karim El Hannouti.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/KarimElHannouti/IZANAGI"
+    }
+  ]
+}
