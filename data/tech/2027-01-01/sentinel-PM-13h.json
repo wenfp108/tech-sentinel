@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "scanned_at_bj": "2027-01-01T13:00:39.639Z",
+    "session": "PM",
+    "trend_summary": {
+      "KNOWLEDGE_BASE": 1,
+      "VIRAL_GIANT": 6,
+      "CODE_LEVERAGE": 2,
+      "VIRAL_UNCATEGORIZED": 27,
+      "TECH_ACCELERATOR": 2,
+      "CORE_PRAGMATISM": 4,
+      "TALENT_GROWTH": 1
+    }
+  },
+  "items": [
+    {
+      "name": "destacalestari56/wan-motion-review",
+      "stars": 995,
+      "full_text": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/destacalestari56/wan-motion-review"
+    },
+    {
+      "name": "indahcajames65/wan-video-cost-comparison",
+      "stars": 864,
+      "full_text": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison"
+    },
+    {
+      "name": "DavidBellamy/claude-sift-beacon-evidence",
+      "stars": 523,
+      "full_text": "",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "name": "yasirnoori/unslop-dashboard",
+      "stars": 356,
+      "full_text": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/yasirnoori/unslop-dashboard"
+    },
+    {
+      "name": "KinGao294/voicedive",
+      "stars": 320,
+      "full_text": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/KinGao294/voicedive"
+    },
+    {
+      "name": "ogentoai/bloodstat",
+      "stars": 230,
+      "full_text": "The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/ogentoai/bloodstat"
+    },
+    {
+      "name": "Clementine5555/GTA-6-PC",
+      "stars": 226,
+      "full_text": "VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard. Last update 01.01.2027",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Clementine5555/GTA-6-PC"
+    },
+    {
+      "name": "heartypicket/solana-rust-arbitrage-bot",
+      "stars": 149,
+      "full_text": "High-performance Solana DEX arbitrage & trading bot in Rust with a native TUI — triangular arb routed via Jupiter across Raydium, Orca & Meteora with dry-run & risk controls",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/heartypicket/solana-rust-arbitrage-bot"
+    },
+    {
+      "name": "Cafekery/Coffee",
+      "stars": 137,
+      "full_text": "A Rust UI framework for macOS and iOS",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Cafekery/Coffee"
+    },
+    {
+      "name": "zfi2/segfuck",
+      "stars": 129,
+      "full_text": "decompilers hate this one simple trick",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/zfi2/segfuck"
+    },
+    {
+      "name": "exoharness/firecracker-macos",
+      "stars": 73,
+      "full_text": "Firecracker as a native macOS process on Apple Silicon, for development",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/exoharness/firecracker-macos"
+    },
+    {
+      "name": "AlapanMondal/air-strings",
+      "stars": 56,
+      "full_text": "Draw strings of light in the air and play them with your fingers. Webcam hand tracking in the browser.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/AlapanMondal/air-strings"
+    },
+    {
+      "name": "Rivervisual/mini-os-mobile",
+      "stars": 43,
+      "full_text": "Mini OS Mobile — native Rust mobile OS, pure-Rust DockDroid Android runtime, and device/SoC porting definitions",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/Rivervisual/mini-os-mobile"
+    }
+  ]
+}
