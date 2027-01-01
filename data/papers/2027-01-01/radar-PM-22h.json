@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "scanned_at_bj": "2027-01-01T22:22:46.045Z",
+    "total_captured": 29,
+    "TRENDING_DIRECTIONS": [
+      "Benchmarking (Heat:522)",
+      "Benchmark (surveying) (Heat:484)",
+      "Carbon footprint (Heat:426)",
+      "Inference (Heat:426)",
+      "Sustainability (Heat:426)"
+    ],
+    "strategy_summary": {
+      "AI_CORE": 7,
+      "PARADIGM_SHIFT": 4,
+      "BIO_REVOLUTION": 13,
+      "ADVANCED_MATERIALS": 1,
+      "NEXT_COMPUTING": 10,
+      "STRATEGIC_ENERGY": 1
+    }
+  },
+  "items": [
+    {
+      "title": "How Hungry is AI? Benchmarking the Energy, Water, and Carbon Footprint of LLM Inference",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Communications of the ACM",
+      "metrics": {
+        "citations": 425,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://arxiv.org/pdf/2505.09598",
+      "reason": "Velocity: 425 citations",
+      "publication_date": "2026-12-29"
+    },
+    {
+      "title": "Higgsino Dark Matter Interpretation of the LUX-ZEPLIN 248 keV Nuclear-Recoil Event",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 137,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://arxiv.org/pdf/2609.01583",
+      "reason": "Velocity: 137 citations",
+      "publication_date": "2026-12-29"
+    },
+    {
+      "title": "Strong Constraints on Higgsino Dark Matter from Solar Capture",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 121,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://doi.org/10.1103/frdg-r6p9",
+      "reason": "Velocity: 121 citations",
+      "publication_date": "2026-12-29"
+    },
+    {
+      "title": "A Survey on Temporal Knowledge Graph Completion: Taxonomy, Progress, and Prospects",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 97,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://doi.org/10.1145/3874861",
+      "reason": "Velocity: 97 citations",
+      "publication_date": "2026-12-26"
+    },
+    {
+      "title": "LeMat-GenBench: a unified evaluation framework for crystal generative models",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "npj Computational Materials",
+      "metrics": {
+        "citations": 57,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION",
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://www.nature.com/articles/s41524-026-02342-0_reference.pdf",
+      "reason": "Velocity: 57 citations",
+      "publication_date": "2026-12-30"
+    },
+    {
+      "title": "Extraordinary High Room-Temperature Carrier Mobility in Graphene-WSe2 Heterostructures",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nano Letters",
+      "metrics": {
+        "citations": 55,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "ADVANCED_MATERIALS"
+      ],
+      "url": "https://arxiv.org/pdf/1909.09523",
+      "reason": "Velocity: 55 citations",
+      "publication_date": "2026-12-30"
+    },
+    {
+      "title": "Stop Misusing T-SNE and UMAP for Visual Analytics",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "IEEE Transactions on Visualization and Computer Graphics",
+      "metrics": {
+        "citations": 52,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://arxiv.org/pdf/2506.08725",
+      "reason": "Velocity: 52 citations",
+      "publication_date": "2026-12-28"
+    },
+    {
+      "title": "Simulating and sampling from quantum circuits with 2D tensor networks",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "npj Quantum Information",
+      "metrics": {
+        "citations": 50,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://www.nature.com/articles/s41534-026-01372-2_reference.pdf",
+      "reason": "Velocity: 50 citations",
+      "publication_date": "2026-12-30"
+    },
+    {
+      "title": "Classifying Logical Gates in Quantum Codes via Cohomology Operations and Symmetry",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Quantum",
+      "metrics": {
+        "citations": 42,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://quantum-journal.org/papers/q-2026-12-29-2317/pdf/",
+      "reason": "Velocity: 42 citations",
+      "publication_date": "2026-12-29"
+    },
+    {
+      "title": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "ACM Computing Surveys",
+      "metrics": {
+        "citations": 38,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://doi.org/10.1145/3877713",
+      "reason": "Velocity: 38 citations",
+      "publication_date": "2026-12-28"
+    },
+    {
+      "title": "El Agente Gráfico: a semantic execution runtime for scientific agents",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Chemical Science",
+      "metrics": {
+        "citations": 37,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE"
+      ],
+      "url": "https://pubs.rsc.org/sc/article-pdf/doi/10.1039/D6SC06851K/15292326/d6sc06851k.pdf",
+      "reason": "Velocity: 37 citations",
+      "publication_date": "2027-01-01"
+    },
+    {
+      "title": "Predicting nonlinear response to strong perturbations in nonequilibrium kinetic schemes",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "metrics": {
+        "citations": 34,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2621824124",
+      "reason": "Velocity: 34 citations",
+      "publication_date": "2026-12-30"
+    },
+    {
+      "title": "Íleo biliar, revisión del manejo quirúrgico",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Cirugía y Cirujanos",
+      "metrics": {
+        "citations": 34,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.cirugiaycirujanos.com/files/circir_2018_86_2_182-186.pdf",
+      "reason": "Velocity: 34 citations",
+      "publication_date": "2026-12-28"
+    },
+    {
+      "title": "Human–AI interactions and the psychological triad: A multi-domain survey of cognitive, behavioral, and emotional impacts",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Computers in Human Behavior Reports",
+      "metrics": {
+        "citations": 33,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "PARADIGM_SHIFT"
+      ],
+      "url": "https://www.sciencedirect.com/science/article/pii/S2451958826006408/pdf",
+      "reason": "Velocity: 33 citations",
+      "publication_date": "2026-12-29"
+    },
+    {
+      "title": "Sequences of Bivariate Bicycle Codes from Covering Graphs",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "PRX Quantum",
+      "metrics": {
+        "citations": 32,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://doi.org/10.1103/vxpb-vjwl",
+      "reason": "Velocity: 32 citations",
+      "publication_date": "2026-12-28"
+    },
+    {
+      "title": "More powerful multiple testing under dependence via randomization",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Bernoulli",
+      "metrics": {
+        "citations": 31,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://arxiv.org/pdf/2305.11126",
+      "reason": "Velocity: 31 citations",
+      "publication_date": "2026-12-28"
+    },
+    {
+      "title": "RNAGenesis: a generative foundation model for functional RNA therapeutics",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Nature Communications",
+      "metrics": {
+        "citations": 29,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41467-026-80093-8_reference.pdf",
+      "reason": "Velocity: 29 citations",
+      "publication_date": "2026-12-30"
+    },
+    {
+      "title": "Elusive Phase Transition in the Replica Limit of Monitored Systems",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review Letters",
+      "metrics": {
+        "citations": 28,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://arxiv.org/pdf/2306.12166",
+      "reason": "Velocity: 28 citations",
+      "publication_date": "2026-12-29"
+    },
+    {
+      "title": "A generalist model for diverse text-guided medical image synthesis",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "npj Digital Medicine",
+      "metrics": {
+        "citations": 27,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "AI_CORE",
+        "BIO_REVOLUTION"
+      ],
+      "url": "https://www.nature.com/articles/s41746-026-03381-z_reference.pdf",
+      "reason": "Velocity: 27 citations",
+      "publication_date": "2026-12-30"
+    },
+    {
+      "title": "Exactly solvable 1 + 1 D chiral lattice gauge theories",
+      "type": "⚡ EARLY_SIGNAL",
+      "journal": "Physical Review D",
+      "metrics": {
+        "citations": 27,
+        "impact_factor": "0.0"
+      },
+      "strategies": [
+        "NEXT_COMPUTING"
+      ],
+      "url": "https://doi.org/10.1103/vgq5-zwqc",
+      "reason": "Velocity: 27 citations",
+      "publication_date": "2026-12-30"
+    }
+  ]
+}
