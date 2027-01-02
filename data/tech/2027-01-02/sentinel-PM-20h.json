@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "scanned_at_bj": "2027-01-02T20:54:48.639Z",
+    "session": "PM",
+    "trend_summary": {
+      "CORE_PRAGMATISM": 4,
+      "VIRAL_GIANT": 7,
+      "KNOWLEDGE_BASE": 2,
+      "CODE_LEVERAGE": 4,
+      "VIRAL_UNCATEGORIZED": 26,
+      "TALENT_GROWTH": 3,
+      "CAREER_MOVES": 1,
+      "TECH_ACCELERATOR": 4,
+      "PARADIGM_SHIFT": 1
+    }
+  },
+  "items": [
+    {
+      "name": "koalabrezo/ValEngine",
+      "stars": 1181,
+      "full_text": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/koalabrezo/ValEngine"
+    },
+    {
+      "name": "Momentumicompact/Lossless-Scaling-Desktop",
+      "stars": 1150,
+      "full_text": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "achimala/superdream",
+      "stars": 1077,
+      "full_text": "An iOS emulator that gives classic games modern graphics.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/achimala/superdream"
+    },
+    {
+      "name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "stars": 681,
+      "full_text": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+      "tags": [
+        "KNOWLEDGE_BASE",
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis"
+    },
+    {
+      "name": "Khizarshah01/cloche",
+      "stars": 518,
+      "full_text": "Your whole menu bar, under glass. A free Mac app.",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/Khizarshah01/cloche"
+    },
+    {
+      "name": "anomalyco/blood-sound",
+      "stars": 429,
+      "full_text": "A code-first sound studio written in Blood",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/anomalyco/blood-sound"
+    },
+    {
+      "name": "hyp3rclaw/crayon-humans",
+      "stars": 348,
+      "full_text": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/hyp3rclaw/crayon-humans"
+    },
+    {
+      "name": "rbrncht/robrun",
+      "stars": 274,
+      "full_text": "ADVANCED ROB RUN GAMING TOOLKIT",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/rbrncht/robrun"
+    },
+    {
+      "name": "wenfengwang/paddock",
+      "stars": 248,
+      "full_text": "#1 open-source platform for building self-improving, always-on agents at scale.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/wenfengwang/paddock"
+    },
+    {
+      "name": "oh-ashen-one/pokemon-legends-skyreach",
+      "stars": 233,
+      "full_text": "A free, fan-made open-world Pokémon game in the browser. Explore, catch, battle, and fly. Made just for fun, never for money. All rights belong to Nintendo, Creatures, GAME FREAK, and The Pokémon Company.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/oh-ashen-one/pokemon-legends-skyreach"
+    },
+    {
+      "name": "poteto/grok-5-aaa-experiments",
+      "stars": 201,
+      "full_text": "Built with Grok 5",
+      "tags": [
+        "VIRAL_GIANT"
+      ],
+      "reason": "FORCE_KEEP",
+      "url": "https://github.com/poteto/grok-5-aaa-experiments"
+    },
+    {
+      "name": "dimentary/dino-mp4",
+      "stars": 146,
+      "full_text": "A tiny vision model compiled to H.264. Stock FFmpeg runs segmentation, depth and a tracker that learns from frame one.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/dimentary/dino-mp4"
+    },
+    {
+      "name": "RodolfoNavarro4251/token-meter",
+      "stars": 138,
+      "full_text": "Zero-dependency CLI tool to estimate LLM token counts and API costs across GPT, Claude, and Gemini before sending prompts.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/RodolfoNavarro4251/token-meter"
+    },
+    {
+      "name": "StitchLocksmith/claude-opus-5.6-jailbreak",
+      "stars": 135,
+      "full_text": "Claude Opus 5.6 Jailbreak refers to adversarial prompting techniques, system-prompt overrides, or wrapper configurations designed to bypass safety guardrails and content moderation policies in a hypothetical or unverified Claude Opus 5.6 model release.",
+      "tags": [
+        "TECH_ACCELERATOR"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/StitchLocksmith/claude-opus-5.6-jailbreak"
+    },
+    {
+      "name": "deaconblue5/Island",
+      "stars": 93,
+      "full_text": "An enhanced port of Super Mario World 2: Yoshi’s Island for Windows, Mac, Linux and Android, with an eventual transition to bit-exact decompilation.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/deaconblue5/Island"
+    },
+    {
+      "name": "SyedMuzamilM/marrow",
+      "stars": 66,
+      "full_text": "Low-memory, GPU-accelerated machine learning & deep learning framework in Blood 0.0.30 (Metal, CUDA, Accelerate AMX, Pure SIMD)",
+      "tags": [
+        "TECH_ACCELERATOR",
+        "TALENT_GROWTH"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/SyedMuzamilM/marrow"
+    },
+    {
+      "name": "dososo/blcaptain-book-pages",
+      "stars": 64,
+      "full_text": "书页图文 · 把一篇文章排成像书刊内页的多页图片，16 套版式，直接发 X 和小红书。适用于 Claude Code / Codex 的 Agent Skill。Turn articles into book-style page images.",
+      "tags": [
+        "CODE_LEVERAGE"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/dososo/blcaptain-book-pages"
+    },
+    {
+      "name": "AI2ROOT/ai2root-mcp",
+      "stars": 62,
+      "full_text": "CVE MCP server for AI-stack components: CISA KEV, EPSS, patch state and component mapping. Read-only, no API key, works in Claude, Cursor and VS Code.",
+      "tags": [
+        "PARADIGM_SHIFT"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/AI2ROOT/ai2root-mcp"
+    },
+    {
+      "name": "joeseesun/voco",
+      "stars": 56,
+      "full_text": "Voco · 全局语音输入、翻译、标注与朗读 · Voice input, translation, annotations and read-aloud for macOS",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/joeseesun/voco"
+    },
+    {
+      "name": "watchgoose-dev/watchgoose",
+      "stars": 54,
+      "full_text": "A Watchman-like file watcher with an uncompromising focus on correctness.",
+      "tags": [
+        "CORE_PRAGMATISM"
+      ],
+      "reason": "STRATEGY",
+      "url": "https://github.com/watchgoose-dev/watchgoose"
+    }
+  ]
+}
